@@ -1,97 +1,99 @@
-# ê°Å¸Å½â ARCKHê BMad Academy
+[![arckhe-bmad-academy — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-bmad-academy/)
 
-> Plataforma educacional interativa para aprender o **BMad Method** - Framework de agentes de IA que permite criar soluêÂ§êÂµes complexas sem ser programador.
+# 🎓 ARCKHÉ AI BMad Academy
+
+> Plataforma educacional interativa para aprender o **BMad Method** - Framework de agentes de IA que permite criar soluções complexas sem ser programador.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-2.2.0-blue.svg)](https://github.com/linnoff88-dev/arckhe-bmad-academy/releases)
+[![Version](https://img.shields.io/badge/version-2.2.0-blue.svg)](https://github.com/linnoff88-dev/BMAD-Academy/releases)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 [![BMAD Method](https://img.shields.io/badge/BMAD-v4.x-green.svg)](https://github.com/bmad-code-org/BMAD-METHOD)
 
-[ê°Å¸ÅÂ Ver Academy Online](https://linnoff88-dev.github.io/ | [ê°Å¸âÅ¡ DocumentaêÂ§êÂ£o](./BMAD_Academy-Doc.md) | [ê°Å¸ââ BMAD Oficial](https://github.com/bmad-code-org/BMAD-METHOD) | [ê°Å¸âÂ¬ Discord](https://discord.gg/gk8jAdXWmj) | [ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues)
+[🌐 Ver Academy Online](https://linnoff88-dev.github.io/arckhe-bmad-academy/BMAD-Academy/) | [📚 Documentação](./BMAD_Academy-Doc.md) | [🔗 BMAD Oficial](https://github.com/bmad-code-org/BMAD-METHOD) | [💬 Discord](https://discord.gg/gk8jAdXWmj) | [🐛 Reportar Bug](https://github.com/linnoff88-dev/BMAD-Academy/issues)
 
 ---
 
-## ê°Å¸ââ Sobre o Projeto
+## 📖 Sobre o Projeto
 
-A **ARCKHê BMad Academy** êÂ© a primeira plataforma educacional em portuguêÂªs dedicada ao ensino do **[BMad Methodê¢âÂ¢](https://github.com/bmad-code-org/BMAD-METHOD)** - Universal AI Agent Framework para desenvolvimento agentic com IA.
+A **ARCKHÉ AI BMad Academy** é a primeira plataforma educacional em português dedicada ao ensino do **[BMad Method™](https://github.com/bmad-code-org/BMAD-METHOD)** - Universal AI Agent Framework para desenvolvimento agentic com IA.
 
-Nosso objetivo êÂ© democratizar a criaêÂ§êÂ£o de soluêÂ§êÂµes tecnolêÂ³gicas, permitindo que qualquer pessoa - advogados, mêÂ©dicos, professores, empreendedores - possa criar sistemas complexos sem precisar saber programar.
+Nosso objetivo é democratizar a criação de soluções tecnológicas, permitindo que qualquer pessoa - advogados, médicos, professores, empreendedores - possa criar sistemas complexos sem precisar saber programar.
 
-### ê°Å¸Å½Â¯ Para Quem êÂ© Este Projeto?
+### 🎯 Para Quem é Este Projeto?
 
-- ê°Å¸âÂ¨ê¢â¬Âê¢Å¡âê¯Â¸Â **Advogados** - Automatize gestêÂ£o de processos e anêÂ¡lise de contratos
-- ê°Å¸âÂ¨ê¢â¬Âê¢Å¡â¢ê¯Â¸Â **MêÂ©dicos** - Crie sistemas de prontuêÂ¡rio e agendamento
-- ê°Å¸âÂ¨ê¢â¬Âê°Å¸ÂÂ« **Professores** - Desenvolva plataformas educacionais interativas
-- ê°Å¸âÂ¼ **Empreendedores** - Construa MVPs e protêÂ³tipos rapidamente
-- ê°Å¸Å½â **Qualquer profissional** que queira criar soluêÂ§êÂµes com IA
+- 👨‍⚖️ **Advogados** - Automatize gestão de processos e análise de contratos
+- 👨‍⚕️ **Médicos** - Crie sistemas de prontuário e agendamento
+- 👨‍🏫 **Professores** - Desenvolva plataformas educacionais interativas
+- 💼 **Empreendedores** - Construa MVPs e protótipos rapidamente
+- 🎓 **Qualquer profissional** que queira criar soluções com IA
 
 ---
 
-## ê¢ÅÂ¨ Funcionalidades
+## ✨ Funcionalidades
 
-### ê°Å¸âÅ¡ Tutorial Completo (17 LiêÂ§êÂµes - v2.2)
+### 📚 Tutorial Completo (17 Lições - v2.2)
 
-Aprenda BMad do bêÂ¡sico ao avanêÂ§ado com conteêÂºdo **direto e prêÂ¡tico**:
+Aprenda BMad do básico ao avançado com conteúdo **direto e prático**:
 
-1. **O que êÂ© o BMad?** - Crie soluêÂ§êÂµes em 3 passos prêÂ¡ticos
-2. **Instalando o BMad** - Setup completo + pêÂ³s-instalaêÂ§êÂ£o
-3. **Conhecendo os Agentes** - Ordem correta: Analyst ê¢â â PM ê¢â â Architect ê¢â â UX-Expert ê¢â â Dev ê¢â â QA
-4. **Comandos BêÂ¡sicos** - Comandos essenciais do BMad
-5. **Entendendo o Comando 'As'** - "Atue como" - Sintaxe e exemplos prêÂ¡ticos
-6. **Casos de Uso PrêÂ¡ticos** - Exemplos por profissêÂ£o
-7. **Arquivos de ConfiguraêÂ§êÂ£o** - Estrutura do `.bmad-core/`
-8. **ReferêÂªncia de Comandos** - Lista completa de comandos
-9. **Criando Projetos com Agentes** - Manual, Semi-automêÂ¡tico, AutomêÂ¡tico
-10. **AtualizaêÂ§êÂ£o e ExpansêÂµes** - Manter BMad atualizado
-11. **MigraêÂ§êÂ£o de Projetos** - Migrar entre versêÂµes
-12. **SoluêÂ§êÂ£o de Problemas** - Troubleshooting completo
-13. **Boas PrêÂ¡ticas** - OtimizaêÂ§êÂ£o e produtividade
-14. **Projetos AvanêÂ§ados** - 5 projetos complexos + desafios
-15. **PrêÂ³ximos Passos** - Comunidade e certificado
-16. **QA Test Architect (AvanêÂ§ado)** - Comandos *risk, *design, *trace, *nfr, *review, *gate
-17. **Workflow Completo BMad** - Planning ê¢â â Sharding ê¢â â Development ê¢â â Deploy
+1. **O que é o BMad?** - Crie soluções em 3 passos práticos
+2. **Instalando o BMad** - Setup completo + pós-instalação
+3. **Conhecendo os Agentes** - Ordem correta: Analyst → PM → Architect → UX-Expert → Dev → QA
+4. **Comandos Básicos** - Comandos essenciais do BMad
+5. **Entendendo o Comando 'As'** - "Atue como" - Sintaxe e exemplos práticos
+6. **Casos de Uso Práticos** - Exemplos por profissão
+7. **Arquivos de Configuração** - Estrutura do `.bmad-core/`
+8. **Referência de Comandos** - Lista completa de comandos
+9. **Criando Projetos com Agentes** - Manual, Semi-automático, Automático
+10. **Atualização e Expansões** - Manter BMad atualizado
+11. **Migração de Projetos** - Migrar entre versões
+12. **Solução de Problemas** - Troubleshooting completo
+13. **Boas Práticas** - Otimização e produtividade
+14. **Projetos Avançados** - 5 projetos complexos + desafios
+15. **Próximos Passos** - Comunidade e certificado
+16. **QA Test Architect (Avançado)** - Comandos *risk, *design, *trace, *nfr, *review, *gate
+17. **Workflow Completo BMad** - Planning → Sharding → Development → Deploy
 
-### ê°Å¸Å½Â® Playground Expandido (NOVO em v2.1)
+### 🎮 Playground Expandido (NOVO em v2.1)
 
-- **13 mêÂ³dulos prêÂ¡ticos** organizados por nêÂ­vel (BêÂ¡sico, IntermediêÂ¡rio, AvanêÂ§ado, Profissional)
-- **56+ têÂ³picos** com exemplos interativos
-- **Desafios prêÂ¡ticos** com sistema de verificaêÂ§êÂ£o
+- **13 módulos práticos** organizados por nível (Básico, Intermediário, Avançado, Profissional)
+- **56+ tópicos** com exemplos interativos
+- **Desafios práticos** com sistema de verificação
 - Terminal simulado com comandos reais do BMad
-- Exemplos rêÂ¡pidos clicêÂ¡veis
-- TestêÂ¡vel sem instalaêÂ§êÂ£o
+- Exemplos rápidos clicáveis
+- Testável sem instalação
 
-### ê°Å¸âÂ¬ Chatbot Assistente
+### 💬 Chatbot Assistente
 
-- Base de conhecimento com 12 têÂ³picos
-- Respostas instantêÂ¢neas sobre BMad
+- Base de conhecimento com 12 tópicos
+- Respostas instantâneas sobre BMad
 - Perguntas sugeridas
 - Interface flutuante intuitiva
 
-### ê°Å¸Å½Â¨ Design Moderno
+### 🎨 Design Moderno
 
 - Dark mode profissional
 - 100% responsivo (mobile-first)
-- AnimaêÂ§êÂµes suaves
+- Animações suaves
 - Paleta de cores moderna
 
 ---
 
-## ê°Å¸Å¡â¬ Como Usar
+## 🚀 Como Usar
 
-### OpêÂ§êÂ£o 1: Acessar Online (Mais FêÂ¡cil)
+### Opção 1: Acessar Online (Mais Fácil)
 
 Acesse diretamente no navegador:
 
-ê°Å¸ââ° **[https://linnoff88-dev.github.io/
+👉 **[https://linnoff88-dev.github.io/arckhe-bmad-academy/BMAD-Academy/](https://linnoff88-dev.github.io/arckhe-bmad-academy/BMAD-Academy/)**
 
-### OpêÂ§êÂ£o 2: Executar Localmente
+### Opção 2: Executar Localmente
 
 ```bash
-# Clone o repositêÂ³rio
+# Clone o repositório
 git clone https://github.com/linnoff88-dev/BMAD-Academy.git
 
 # Entre na pasta
-cd arckhe-bmad-academy/bmad-academy
+cd BMAD-Academy/bmad-academy
 
 # Abra o index.html no navegador
 # Windows
@@ -104,103 +106,103 @@ open index.html
 xdg-open index.html
 ```
 
-NêÂ£o requer instalaêÂ§êÂ£o de dependêÂªncias! êâ° apenas HTML, CSS e JavaScript puro.
+Não requer instalação de dependências! É apenas HTML, CSS e JavaScript puro.
 
 ---
 
-## ê°Å¸âÂ Estrutura do Projeto
+## 📁 Estrutura do Projeto
 
 ```
 bmad-academy/
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ index.html              # Estrutura principal da aplicaêÂ§êÂ£o
-ê¢âÅê¢ââ¬ê¢ââ¬ README.md               # Este arquivo
-ê¢âÅê¢ââ¬ê¢ââ¬ BMAD_Academy-Doc.md     # DocumentaêÂ§êÂ£o completa
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ css/
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ style.css           # Estilos completos (642 linhas)
-ê¢ââ
-ê¢âÅê¢ââ¬ê¢ââ¬ js/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ app.js              # LêÂ³gica de navegaêÂ§êÂ£o e terminal
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ chat.js             # Chatbot assistente
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ knowledge.js        # Base de conhecimento
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ lessons.js          # 15 liêÂ§êÂµes completas (1.520 linhas!)
-ê¢ââ
-ê¢ââê¢ââ¬ê¢ââ¬ assets/
-    ê¢ââê¢ââ¬ê¢ââ¬ images/             # Imagens do projeto
+│
+├── index.html              # Estrutura principal da aplicação
+├── README.md               # Este arquivo
+├── BMAD_Academy-Doc.md     # Documentação completa
+│
+├── css/
+│   └── style.css           # Estilos completos (642 linhas)
+│
+├── js/
+│   ├── app.js              # Lógica de navegação e terminal
+│   ├── chat.js             # Chatbot assistente
+│   ├── knowledge.js        # Base de conhecimento
+│   └── lessons.js          # 15 lições completas (1.520 linhas!)
+│
+└── assets/
+    └── images/             # Imagens do projeto
 ```
 
-**Total:** ~2.000 linhas de cêÂ³digo | **Peso:** < 50KB | **DependêÂªncias:** 0
+**Total:** ~2.000 linhas de código | **Peso:** < 50KB | **Dependências:** 0
 
 ---
 
-## ê°Å¸Å½â O Que VocêÂª Vai Aprender
+## 🎓 O Que Você Vai Aprender
 
 ### Fundamentos
-- ê¢Åâ¦ O que êÂ© BMad Method e como funciona
-- ê¢Åâ¦ InstalaêÂ§êÂ£o e configuraêÂ§êÂ£o completa
-- ê¢Åâ¦ Todos os 8 agentes principais (dev, ux-expert, pm, architect, analyst, qa, writer, data-scientist)
+- ✅ O que é BMad Method e como funciona
+- ✅ Instalação e configuração completa
+- ✅ Todos os 8 agentes principais (dev, ux-expert, pm, architect, analyst, qa, writer, data-scientist)
 
-### PrêÂ¡tica
-- ê¢Åâ¦ Criar projetos do zero
-- ê¢Åâ¦ 3 modos de automaêÂ§êÂ£o (Manual, Semi-automêÂ¡tico, AutomêÂ¡tico)
-- ê¢Åâ¦ Casos de uso reais por profissêÂ£o
-- ê¢Åâ¦ 5 projetos avanêÂ§ados completos
+### Prática
+- ✅ Criar projetos do zero
+- ✅ 3 modos de automação (Manual, Semi-automático, Automático)
+- ✅ Casos de uso reais por profissão
+- ✅ 5 projetos avançados completos
 
-### AvanêÂ§ado
-- ê¢Åâ¦ AtualizaêÂ§êÂ£o e migraêÂ§êÂ£o de projetos
-- ê¢Åâ¦ SoluêÂ§êÂ£o de problemas comuns
-- ê¢Åâ¦ Boas prêÂ¡ticas e otimizaêÂ§êÂ£o
-- ê¢Åâ¦ ExpansêÂµes especializadas (Game Dev, DevOps, Mobile)
+### Avançado
+- ✅ Atualização e migração de projetos
+- ✅ Solução de problemas comuns
+- ✅ Boas práticas e otimização
+- ✅ Expansões especializadas (Game Dev, DevOps, Mobile)
 
 ---
 
-## ê°Å¸âºÂ ê¯Â¸Â Tecnologias Utilizadas
+## 🛠️ Tecnologias Utilizadas
 
-| Tecnologia | VersêÂ£o | Uso |
+| Tecnologia | Versão | Uso |
 |-----------|---------|-----|
-| HTML5 | - | Estrutura semêÂ¢ntica |
+| HTML5 | - | Estrutura semântica |
 | CSS3 | - | Grid, Flexbox, Animations |
-| JavaScript | ES6+ | LêÂ³gica e interatividade |
-| Git | - | Controle de versêÂ£o |
+| JavaScript | ES6+ | Lógica e interatividade |
+| Git | - | Controle de versão |
 
-**Sem frameworks ou bibliotecas externas!** CêÂ³digo puro, performêÂ¡tico e fêÂ¡cil de entender.
+**Sem frameworks ou bibliotecas externas!** Código puro, performático e fácil de entender.
 
 ---
 
-## ê°Å¸Â¤Â Como Contribuir
+## 🤝 Como Contribuir
 
-ContribuiêÂ§êÂµes sêÂ£o muito bem-vindas! Veja como vocêÂª pode ajudar:
+Contribuições são muito bem-vindas! Veja como você pode ajudar:
 
 ### 1. Reportar Bugs
 
-Encontrou um erro? [Abra uma issue](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues/new) descrevendo:
+Encontrou um erro? [Abra uma issue](https://github.com/linnoff88-dev/BMAD-Academy/issues/new) descrevendo:
 - O que aconteceu
-- O que vocêÂª esperava
+- O que você esperava
 - Passos para reproduzir
-- Screenshots (se aplicêÂ¡vel)
+- Screenshots (se aplicável)
 
 ### 2. Sugerir Melhorias
 
-Tem uma ideia? [Sugira uma feature](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues/new) explicando:
+Tem uma ideia? [Sugira uma feature](https://github.com/linnoff88-dev/BMAD-Academy/issues/new) explicando:
 - Qual problema resolve
 - Como funcionaria
-- BenefêÂ­cios para os usuêÂ¡rios
+- Benefícios para os usuários
 
-### 3. Contribuir com CêÂ³digo
+### 3. Contribuir com Código
 
 ```bash
-# 1. Fork o repositêÂ³rio
+# 1. Fork o repositório
 # 2. Clone seu fork
 git clone https://github.com/SEU-USUARIO/BMAD-Academy.git
 
 # 3. Crie uma branch para sua feature
 git checkout -b feature/minha-feature
 
-# 4. FaêÂ§a suas alteraêÂ§êÂµes
+# 4. Faça suas alterações
 
 # 5. Commit com mensagem descritiva
-git commit -m "feat: adiciona nova liêÂ§êÂ£o sobre X"
+git commit -m "feat: adiciona nova lição sobre X"
 
 # 6. Push para seu fork
 git push origin feature/minha-feature
@@ -208,150 +210,146 @@ git push origin feature/minha-feature
 # 7. Abra um Pull Request
 ```
 
-### 4. Melhorar DocumentaêÂ§êÂ£o
+### 4. Melhorar Documentação
 
-A documentaêÂ§êÂ£o nunca estêÂ¡ completa! Ajude a:
-- Corrigir erros de portuguêÂªs
+A documentação nunca está completa! Ajude a:
+- Corrigir erros de português
 - Adicionar exemplos
 - Traduzir para outros idiomas
-- Criar tutoriais em vêÂ­deo
+- Criar tutoriais em vídeo
 
 ---
 
-## ê°Å¸âÅ  EstatêÂ­sticas do Projeto
+## 📊 Estatísticas do Projeto
 
-| MêÂ©trica | Valor |
+| Métrica | Valor |
 |---------|-------|
-| **LiêÂ§êÂµes** | 17 liêÂ§êÂµes completas |
+| **Lições** | 17 lições completas |
 | **Agentes Documentados** | 10+ agentes (dev, pm, architect, ux-expert, analyst, qa, writer, data-scientist, sm, po) |
 | **Comandos Explicados** | 15+ comandos |
-| **Casos de Uso** | 4 profissêÂµes |
-| **Projetos AvanêÂ§ados** | 5 projetos completos |
-| **Linhas de CêÂ³digo** | ~2.000 linhas |
-| **Idioma** | PortuguêÂªs (PT-BR) |
+| **Casos de Uso** | 4 profissões |
+| **Projetos Avançados** | 5 projetos completos |
+| **Linhas de Código** | ~2.000 linhas |
+| **Idioma** | Português (PT-BR) |
 
 ---
 
-## ê°Å¸âÂºê¯Â¸Â Roadmap
+## 🗺️ Roadmap
 
-### VersêÂ£o 2.0 ê¢Åâ¦ (LanêÂ§amento Inicial)
+### Versão 2.0 ✅ (Lançamento Inicial)
 
-- [x] 15 liêÂ§êÂµes completas
+- [x] 15 lições completas
 - [x] Playground interativo melhorado
 - [x] Chatbot assistente
 - [x] Design responsivo
-- [x] DocumentaêÂ§êÂ£o completa
+- [x] Documentação completa
 
-### VersêÂ£o 2.1 ê¢Åâ¦ (Atual - RevisêÂ£o Educacional)
+### Versão 2.1 ✅ (Atual - Revisão Educacional)
 
-- [x] **LiêÂ§êÂµes revisadas** - ConteêÂºdo direto, claro e prêÂ¡tico
-- [x] **LiêÂ§êÂ£o 1** - Texto focado em "como usar" em 3 passos
-- [x] **LiêÂ§êÂ£o 2** - TêÂ³picos 4 e 5 adicionados (pêÂ³s-instalaêÂ§êÂ£o + integraêÂ§êÂ£o IDEs)
-- [x] **LiêÂ§êÂ£o 3** - Ordem correta dos agentes (Analyst ê¢â â PM ê¢â â Architect ê¢â â UX ê¢â â Dev ê¢â â QA)
-- [x] **LiêÂ§êÂ£o 5** - ExplicaêÂ§êÂ£o completa do comando "As" (Atue como)
-- [x] **Playground expandido** - 13 mêÂ³dulos com 56+ têÂ³picos prêÂ¡ticos
-- [x] **ReferêÂªncias ao BMAD oficial** - Links para repositêÂ³rio e documentaêÂ§êÂ£o
-- [x] DocumentaêÂ§êÂ£o têÂ©cnica completa
+- [x] **Lições revisadas** - Conteúdo direto, claro e prático
+- [x] **Lição 1** - Texto focado em "como usar" em 3 passos
+- [x] **Lição 2** - Tópicos 4 e 5 adicionados (pós-instalação + integração IDEs)
+- [x] **Lição 3** - Ordem correta dos agentes (Analyst → PM → Architect → UX → Dev → QA)
+- [x] **Lição 5** - Explicação completa do comando "As" (Atue como)
+- [x] **Playground expandido** - 13 módulos com 56+ tópicos práticos
+- [x] **Referências ao BMAD oficial** - Links para repositório e documentação
+- [x] Documentação técnica completa
 
-### VersêÂ£o 2.2 ê¢Åâ¦ (Atual - ExpansêÂ£o Profissional)
+### Versão 2.2 ✅ (Atual - Expansão Profissional)
 
-- [x] **17 liêÂ§êÂµes completas** - Adicionadas liêÂ§êÂµes 16 e 17
-- [x] **LiêÂ§êÂ£o 16: QA Test Architect** - Comandos avanêÂ§ados (*risk, *design, *trace, *nfr, *review, *gate)
-- [x] **LiêÂ§êÂ£o 17: Workflow Completo** - Planning ê¢â â Sharding ê¢â â Development completo
+- [x] **17 lições completas** - Adicionadas lições 16 e 17
+- [x] **Lição 16: QA Test Architect** - Comandos avançados (*risk, *design, *trace, *nfr, *review, *gate)
+- [x] **Lição 17: Workflow Completo** - Planning → Sharding → Development completo
 - [x] **10 agentes documentados** - Adicionados SM, PO, writer, data-scientist
 - [x] **8 IDEs suportadas** - Claude Code, Cursor, VS Code, Windsurf, Gemini, OpenCode, Codex CLI, Codex Web
-- [x] **Knowledge.js expandido** - Novos têÂ³picos: qa_advanced, workflow, sharding, quality_gates, sm_po
-- [x] **Sintaxe de invocaêÂ§êÂ£o** - ExplicaêÂ§êÂ£o de @ vs / por IDE
-- [x] **Quality Gates** - ExplicaêÂ§êÂ£o completa de PASS/CONCERNS/FAIL/WAIVED
-- [x] **Sharding** - Conceito e uso de êÂ©picos/stories
+- [x] **Knowledge.js expandido** - Novos tópicos: qa_advanced, workflow, sharding, quality_gates, sm_po
+- [x] **Sintaxe de invocação** - Explicação de @ vs / por IDE
+- [x] **Quality Gates** - Explicação completa de PASS/CONCERNS/FAIL/WAIVED
+- [x] **Sharding** - Conceito e uso de épicos/stories
 - [x] **Workflow 3 fases** - Planning, Sharding, Development
 
-### VersêÂ£o 2.3 ê°Å¸âÅ (PrêÂ³xima)
+### Versão 2.3 🔜 (Próxima)
 
-- [ ] MêÂ³dulos playground 14 e 15 (QA Test Architect e Workflow)
-- [ ] Atualizar LiêÂ§êÂ£o 4 com comandos dos agentes
-- [ ] Sistema de progresso do usuêÂ¡rio
-- [ ] Screenshots e demos em vêÂ­deo
+- [ ] Módulos playground 14 e 15 (QA Test Architect e Workflow)
+- [ ] Atualizar Lição 4 com comandos dos agentes
+- [ ] Sistema de progresso do usuário
+- [ ] Screenshots e demos em vídeo
 
-### VersêÂ£o 3.0 ê°Å¸âÂ® (Futuro)
+### Versão 3.0 🔮 (Futuro)
 
 - [ ] Tema light mode
-- [ ] Mais liêÂ§êÂµes (20+ liêÂ§êÂµes)
-- [ ] Quiz interativo por liêÂ§êÂ£o
-- [ ] IntegraêÂ§êÂ£o com IA real (API)
-- [ ] Sistema de usuêÂ¡rios
-- [ ] FêÂ³rum de discussêÂ£o
+- [ ] Mais lições (20+ lições)
+- [ ] Quiz interativo por lição
+- [ ] Integração com IA real (API)
+- [ ] Sistema de usuários
+- [ ] Fórum de discussão
 
 ---
 
-## ê°Å¸âÂ LicenêÂ§a
+## 📝 Licença
 
-Este projeto estêÂ¡ sob a licenêÂ§a MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 
-## ê°Å¸âÂ¨ê¢â¬Âê°Å¸âÂ» Autor
+## 👨‍💻 Autor
 
-**ARCKHê**
+**ARCKHÉ AI**
 - Email: linnoff88-dev@gmail.com
 - GitHub: [@linnoff88-dev](https://github.com/linnoff88-dev)
 
 ---
 
-## ê°Å¸â¢Â Agradecimentos
+## 🙏 Agradecimentos
 
-- **[BMad Methodê¢âÂ¢](https://github.com/bmad-code-org/BMAD-METHOD)** - Universal AI Agent Framework oficial
+- **[BMad Method™](https://github.com/bmad-code-org/BMAD-METHOD)** - Universal AI Agent Framework oficial
 - **[Discord BMAD](https://discord.gg/gk8jAdXWmj)** - Comunidade oficial do BMAD
 - **Claude Code** - Ferramenta que auxiliou no desenvolvimento
 - **Comunidade Open Source** - Por todo o suporte e conhecimento compartilhado
 
 ---
 
-## ê°Å¸ââ Links Oficiais do BMAD Method
+## 🔗 Links Oficiais do BMAD Method
 
-- ê°Å¸ÂÂ  **RepositêÂ³rio Oficial:** [github.com/bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
-- ê°Å¸âÅ¡ **DocumentaêÂ§êÂ£o Oficial:** [User Guide](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/docs/user-guide.md)
-- ê°Å¸âÂ¬ **Discord Oficial:** [discord.gg/gk8jAdXWmj](https://discord.gg/gk8jAdXWmj)
-- ê°Å¸âÂ¦ **NPM Package:** `npx bmad-method install`
-- ê°Å¸ââ **VersêÂ£o EstêÂ¡vel:** v4.x | **Early Access:** v6 Alpha
+- 🏠 **Repositório Oficial:** [github.com/bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+- 📚 **Documentação Oficial:** [User Guide](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/docs/user-guide.md)
+- 💬 **Discord Oficial:** [discord.gg/gk8jAdXWmj](https://discord.gg/gk8jAdXWmj)
+- 📦 **NPM Package:** `npx bmad-method install`
+- 📖 **Versão Estável:** v4.x | **Early Access:** v6 Alpha
 
 ---
 
-## ê°Å¸âÅ¾ Suporte
+## 📞 Suporte
 
 Precisa de ajuda?
 
-- ê°Å¸âÂ¬ **Chatbot da Academy** - Use o assistente integrado
-- ê°Å¸Ââº **GitHub Issues** - [Abra uma issue](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues)
-- ê°Å¸âÂ§ **Email** - linnoff88-dev@gmail.com
+- 💬 **Chatbot da Academy** - Use o assistente integrado
+- 🐛 **GitHub Issues** - [Abra uma issue](https://github.com/linnoff88-dev/BMAD-Academy/issues)
+- 📧 **Email** - linnoff88-dev@gmail.com
 
 ---
 
-## ê¢Â­Â Gostou do Projeto?
+## ⭐ Gostou do Projeto?
 
 Se este projeto te ajudou, considere:
 
-- ê¢Â­Â Dar uma **estrela** no GitHub
-- ê°Å¸ââ **Compartilhar** com outros profissionais
-- ê°Å¸Ââº **Reportar bugs** e sugerir melhorias
-- ê°Å¸Â¤Â **Contribuir** com cêÂ³digo ou documentaêÂ§êÂ£o
+- ⭐ Dar uma **estrela** no GitHub
+- 🔄 **Compartilhar** com outros profissionais
+- 🐛 **Reportar bugs** e sugerir melhorias
+- 🤝 **Contribuir** com código ou documentação
 
 ---
 
 <p align="center">
-  <strong>Desenvolvido com ê°Å¸Â¤â por ARCKHê usando BMad Method e Claude Code</strong>
+  <strong>Desenvolvido com 🤖 por ARCKHÉ AI usando BMad Method e Claude Code</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/linnoff88-dev/BMAD-Academy">ê¢Â­Â Star</a> ê¢â¬Â¢
-  <a href="https://github.com/linnoff88-dev/arckhe-bmad-academy/issues">ê°Å¸Ââº Issues</a> ê¢â¬Â¢
-  <a href="https://github.com/linnoff88-dev/arckhe-bmad-academy/pulls">ê°Å¸ââ¬ Pull Requests</a>
+  <a href="https://github.com/linnoff88-dev/BMAD-Academy">⭐ Star</a> •
+  <a href="https://github.com/linnoff88-dev/BMAD-Academy/issues">🐛 Issues</a> •
+  <a href="https://github.com/linnoff88-dev/BMAD-Academy/pulls">🔀 Pull Requests</a>
 </p>
 
 ---
 
-**êÅ¡ltima AtualizaêÂ§êÂ£o:** Janeiro 2025 | **VersêÂ£o:** 2.2.0 | **BMAD Method:** v4.x
-
----
-
-Projeto adaptado da comunidade ARCKHê TDS - ARCKHÉe
+**Última Atualização:** Janeiro 2025 | **Versão:** 2.2.0 | **BMAD Method:** v4.x
