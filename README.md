@@ -3,11 +3,11 @@
 > Plataforma educacional interativa para aprender o **BMad Method** - Framework de agentes de IA que permite criar soluêÂ§êÂµes complexas sem ser programador.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-2.2.0-blue.svg)](https://github.com/linnoff88-dev/BMAD-Academy/releases)
+[![Version](https://img.shields.io/badge/version-2.2.0-blue.svg)](https://github.com/linnoff88-dev/arckhe-bmad-academy/releases)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 [![BMAD Method](https://img.shields.io/badge/BMAD-v4.x-green.svg)](https://github.com/bmad-code-org/BMAD-METHOD)
 
-[ê°Å¸ÅÂ Ver Academy Online](https://linnoff88-dev.github.io/ | [ê°Å¸âÅ¡ DocumentaêÂ§êÂ£o](./BMAD_Academy-Doc.md) | [ê°Å¸ââ BMAD Oficial](https://github.com/bmad-code-org/BMAD-METHOD) | [ê°Å¸âÂ¬ Discord](https://discord.gg/gk8jAdXWmj) | [ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/BMAD-Academy/issues)
+[ê°Å¸ÅÂ Ver Academy Online](https://linnoff88-dev.github.io/ | [ê°Å¸âÅ¡ DocumentaêÂ§êÂ£o](./BMAD_Academy-Doc.md) | [ê°Å¸ââ BMAD Oficial](https://github.com/bmad-code-org/BMAD-METHOD) | [ê°Å¸âÂ¬ Discord](https://discord.gg/gk8jAdXWmj) | [ê°Å¸Ââº Reportar Bug](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues)
 
 ---
 
@@ -91,7 +91,7 @@ Acesse diretamente no navegador:
 git clone https://github.com/linnoff88-dev/BMAD-Academy.git
 
 # Entre na pasta
-cd BMAD-Academy/bmad-academy
+cd arckhe-bmad-academy/bmad-academy
 
 # Abra o index.html no navegador
 # Windows
@@ -174,7 +174,7 @@ ContribuiêÂ§êÂµes sêÂ£o muito bem-vindas! Veja como vocêÂª p
 
 ### 1. Reportar Bugs
 
-Encontrou um erro? [Abra uma issue](https://github.com/linnoff88-dev/BMAD-Academy/issues/new) descrevendo:
+Encontrou um erro? [Abra uma issue](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues/new) descrevendo:
 - O que aconteceu
 - O que vocêÂª esperava
 - Passos para reproduzir
@@ -182,7 +182,7 @@ Encontrou um erro? [Abra uma issue](https://github.com/linnoff88-dev/BMAD-Academ
 
 ### 2. Sugerir Melhorias
 
-Tem uma ideia? [Sugira uma feature](https://github.com/linnoff88-dev/BMAD-Academy/issues/new) explicando:
+Tem uma ideia? [Sugira uma feature](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues/new) explicando:
 - Qual problema resolve
 - Como funcionaria
 - BenefêÂ­cios para os usuêÂ¡rios
@@ -322,7 +322,7 @@ Este projeto estêÂ¡ sob a licenêÂ§a MIT. Veja o arquivo [LICENSE](LICE
 Precisa de ajuda?
 
 - ê°Å¸âÂ¬ **Chatbot da Academy** - Use o assistente integrado
-- ê°Å¸Ââº **GitHub Issues** - [Abra uma issue](https://github.com/linnoff88-dev/BMAD-Academy/issues)
+- ê°Å¸Ââº **GitHub Issues** - [Abra uma issue](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues)
 - ê°Å¸âÂ§ **Email** - linnoff88-dev@gmail.com
 
 ---
@@ -344,8 +344,8 @@ Se este projeto te ajudou, considere:
 
 <p align="center">
   <a href="https://github.com/linnoff88-dev/BMAD-Academy">ê¢Â­Â Star</a> ê¢â¬Â¢
-  <a href="https://github.com/linnoff88-dev/BMAD-Academy/issues">ê°Å¸Ââº Issues</a> ê¢â¬Â¢
-  <a href="https://github.com/linnoff88-dev/BMAD-Academy/pulls">ê°Å¸ââ¬ Pull Requests</a>
+  <a href="https://github.com/linnoff88-dev/arckhe-bmad-academy/issues">ê°Å¸Ââº Issues</a> ê¢â¬Â¢
+  <a href="https://github.com/linnoff88-dev/arckhe-bmad-academy/pulls">ê°Å¸ââ¬ Pull Requests</a>
 </p>
 
 ---

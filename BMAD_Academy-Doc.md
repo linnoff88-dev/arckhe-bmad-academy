@@ -1019,7 +1019,7 @@ A definir (sugestêÂ£o: MIT License)
 
 Encontrou um bug? Tem uma sugestêÂ£o?
 
-- **Issues:** https://github.com/linnoff88-dev/BMAD-Academy/issues
+- **Issues:** https://github.com/linnoff88-dev/arckhe-bmad-academy/issues
 - **Email:** linnoff88-dev@gmail.com
 
 ---

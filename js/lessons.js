@@ -1316,7 +1316,7 @@ As dev, implemente funêÂ§êÂ£o de login
                         <li>Sistema operacional</li>
                     </ul>
                 </li>
-                <li>Abra issue no GitHub: https://github.com/linnoff88-dev/BMAD-Academy/issues</li>
+                <li>Abra issue no GitHub: https://github.com/linnoff88-dev/arckhe-bmad-academy/issues</li>
                 <li>Ou pergunte no chatbot desta academy!</li>
             </ol>
 
