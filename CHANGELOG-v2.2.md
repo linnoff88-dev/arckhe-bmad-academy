@@ -246,4 +246,4 @@ start index.html  # Windows
 
 ---
 
-**Desenvolvido por ARCKHê | Janeiro 2025**
+**Desenvolvido por ARCKHÉ | Janeiro 2025**

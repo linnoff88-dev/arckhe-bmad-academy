@@ -1,4 +1,4 @@
-# ê°Å¸Â§Â­ ARCKHê BMad Academy ê¢â¬â Registro de AlteraêÂ§êÂµes e Melhorias
+# ê°Å¸Â§Â­ ARCKHÉ BMad Academy ê¢â¬â Registro de AlteraêÂ§êÂµes e Melhorias
 
 ### Objetivo
 Consolidar todas as mudanêÂ§as e aprimoramentos feitos apêÂ³s a criaêÂ§êÂ£o inicial do conteêÂºdo da Academy, para manter a documentaêÂ§êÂ£o têÂ©cnica sempre atualizada.

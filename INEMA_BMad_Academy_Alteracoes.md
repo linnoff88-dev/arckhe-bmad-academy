@@ -1,7 +1,7 @@
-# ê°Å¸Â§Â­ ARCKHê BMad Academy ê¢â¬â Registro de AlteraêÂ§êÂµes e Melhorias
+# ê°Å¸Â§Â­ ARCKHÉ BMad Academy ê¢â¬â Registro de AlteraêÂ§êÂµes e Melhorias
 
 ### Objetivo
-Consolidar todas as mudanêÂ§as e aprimoramentos feitos durante o desenvolvimento da ARCKHê BMad Academy v2.0.
+Consolidar todas as mudanêÂ§as e aprimoramentos feitos durante o desenvolvimento da ARCKHÉ BMad Academy v2.0.
 
 ---
 
@@ -300,7 +300,7 @@ Consolidar todas as mudanêÂ§as e aprimoramentos feitos durante o desenvolvi
 
 ## Resumo Executivo
 
-A **ARCKHê BMad Academy v2.0** êÂ© uma plataforma educacional completa que ensina o BMad Method do bêÂ¡sico ao avanêÂ§ado, com:
+A **ARCKHÉ BMad Academy v2.0** êÂ© uma plataforma educacional completa que ensina o BMad Method do bêÂ¡sico ao avanêÂ§ado, com:
 
 ê¢Åâ¦ **15 liêÂ§êÂµes** completas e prêÂ¡ticas
 ê¢Åâ¦ **Playground interativo** com terminal simulado
@@ -316,5 +316,5 @@ A **ARCKHê BMad Academy v2.0** êÂ© uma plataforma educacional completa q
 
 ---
 
-**Desenvolvido com ê°Å¸Â¤â por ARCKHê usando BMad Method e Claude Code**
+**Desenvolvido com ê°Å¸Â¤â por ARCKHÉ usando BMad Method e Claude Code**
 **VersêÂ£o**: 2.0.0 | **Data**: Outubro 2024

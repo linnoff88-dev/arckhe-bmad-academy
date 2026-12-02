@@ -1,4 +1,4 @@
-# ê°Å¸Å½Â® ARCKHê BMad Academy - Playground Expandido
+# ê°Å¸Å½Â® ARCKHÉ BMad Academy - Playground Expandido
 
 ## MêÂ³dulo 1 ê¢â¬â IntroduêÂ§êÂ£o ao Playground
 1.1 Como usar o terminal simulado  

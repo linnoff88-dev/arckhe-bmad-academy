@@ -1,4 +1,4 @@
-# ê°Å¸âË ARCKHê BMad Academy - Estrutura de MêÂ³dulos
+# ê°Å¸âË ARCKHÉ BMad Academy - Estrutura de MêÂ³dulos
 
 ## MêÂ³dulo 1 ê¢â¬â IntroduêÂ§êÂ£o ao BMad Method
 1.1 O que êÂ© o BMad  
@@ -96,5 +96,5 @@
 ## MêÂ³dulo 15 ê¢â¬â Suporte e Comunidade
 15.1 Chatbot de ajuda contextual  
 15.2 Dicas de uso do assistente  
-15.3 Comunidade ARCKHê no GitHub  
+15.3 Comunidade ARCKHÉ no GitHub  
 15.4 AtualizaêÂ§êÂµes e roadmap do projeto

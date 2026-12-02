@@ -1,4 +1,4 @@
-# ê°Å¸âÅ¡ ARCKHê BMad Academy - DocumentaêÂ§êÂ£o Completa
+# ê°Å¸âÅ¡ ARCKHÉ BMad Academy - DocumentaêÂ§êÂ£o Completa
 
 ## ê°Å¸Å½Â¯ VisêÂ£o Geral
 
@@ -1001,7 +1001,7 @@ A definir (sugestêÂ£o: MIT License)
 
 ## ê°Å¸âÂ¨ê¢â¬Âê°Å¸âÂ» Autor
 
-**ARCKHê**
+**ARCKHÉ**
 - Email: linnoff88-dev@gmail.com
 - GitHub: [@linnoff88-dev](https://github.com/linnoff88-dev)
 
