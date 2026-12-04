@@ -1,100 +1,100 @@
-# ê°Å¸âË ARCKHÉ BMad Academy - Estrutura de MêÂ³dulos
+# 📘 ARCKHÉ BMad Academy - Estrutura de Módulos
 
-## MêÂ³dulo 1 ê¢â¬â IntroduêÂ§êÂ£o ao BMad Method
-1.1 O que êÂ© o BMad  
-1.2 Conceito de agentes e automaêÂ§êÂ£o  
-1.3 Por que o BMad facilita a criaêÂ§êÂ£o sem programar  
-1.4 Estrutura geral do mêÂ©todo (Master ê¢â â Agentes ê¢â â Projeto)
+## Módulo 1 – Introdução ao BMad Method
+1.1 O que é o BMad  
+1.2 Conceito de agentes e automação  
+1.3 Por que o BMad facilita a criação sem programar  
+1.4 Estrutura geral do método (Master → Agentes → Projeto)
 
-## MêÂ³dulo 2 ê¢â¬â InstalaêÂ§êÂ£o e ConfiguraêÂ§êÂ£o Geral
+## Módulo 2 – Instalação e Configuração Geral
 2.1 Requisitos do sistema (Node.js, terminal, API keys)  
-2.2 InstalaêÂ§êÂ£o do BMad passo a passo  
-2.3 VerificaêÂ§êÂ£o de instalaêÂ§êÂ£o (`npx bmad-method status`)  
-2.4 ConfiguraêÂ§êÂ£o inicial do ambiente  
+2.2 Instalação do BMad passo a passo  
+2.3 Verificação de instalação (`npx bmad-method status`)  
+2.4 Configuração inicial do ambiente  
 2.5 Ajustes na IDE (Claude, Cursor, Gemini)
 
-## MêÂ³dulo 3 ê¢â¬â Como ComeêÂ§ar
-3.1 Criando seu primeiro diretêÂ³rio BMad  
+## Módulo 3 – Como Começar
+3.1 Criando seu primeiro diretório BMad  
 3.2 Inicializando um projeto  
-3.3 Entendendo o fluxo bêÂ¡sico dos agentes  
-3.4 Teste rêÂ¡pido com comandos principais (`list:agents`, `help`, `update`)
+3.3 Entendendo o fluxo básico dos agentes  
+3.4 Teste rápido com comandos principais (`list:agents`, `help`, `update`)
 
-## MêÂ³dulo 4 ê¢â¬â Agentes e Suas FunêÂ§êÂµes
-4.1 dev ê¢â¬â Desenvolvedor Full Stack  
-4.2 ux-expert (Sally) ê¢â¬â Designer UX/UI  
-4.3 pm ê¢â¬â Gerente de Produto  
-4.4 architect ê¢â¬â Arquiteto de Software  
-4.5 analyst ê¢â¬â Analista de NegêÂ³cios  
-4.6 qa ê¢â¬â Especialista em Testes  
-4.7 IntegraêÂ§êÂ£o entre agentes e fluxo de trabalho
+## Módulo 4 – Agentes e Suas Funções
+4.1 dev – Desenvolvedor Full Stack  
+4.2 ux-expert (Sally) – Designer UX/UI  
+4.3 pm – Gerente de Produto  
+4.4 architect – Arquiteto de Software  
+4.5 analyst – Analista de Negócios  
+4.6 qa – Especialista em Testes  
+4.7 Integração entre agentes e fluxo de trabalho
 
-## MêÂ³dulo 5 ê¢â¬â Uso em Projetos
+## Módulo 5 – Uso em Projetos
 5.1 Estrutura de um projeto completo  
-5.2 Fluxo de execuêÂ§êÂ£o ideal entre agentes  
-5.3 Boas prêÂ¡ticas e sequenciamento  
-5.4 Exemplo prêÂ¡tico: Sistema de Agendamento
+5.2 Fluxo de execução ideal entre agentes  
+5.3 Boas práticas e sequenciamento  
+5.4 Exemplo prático: Sistema de Agendamento
 
-## MêÂ³dulo 6 ê¢â¬â O que Fazer em Cada Novo Projeto
+## Módulo 6 – O que Fazer em Cada Novo Projeto
 6.1 Criar pasta e estrutura inicial  
 6.2 Gerar e editar `bmad-config.json`  
 6.3 Registrar agentes em `bmad-registry.json`  
-6.4 Executar comandos bêÂ¡sicos de inicializaêÂ§êÂ£o  
-6.5 Manter compatibilidade entre versêÂµes
+6.4 Executar comandos básicos de inicialização  
+6.5 Manter compatibilidade entre versões
 
-## MêÂ³dulo 7 ê¢â¬â Arquivos de ConfiguraêÂ§êÂ£o
+## Módulo 7 – Arquivos de Configuração
 7.1 Estrutura da pasta `.bmad-core`  
-7.2 FunêÂ§êÂ£o do `bmad-config.json`  
-7.3 FunêÂ§êÂ£o do `bmad-registry.json`  
-7.4 DiretêÂ³rio `agents/` e expansêÂµes  
+7.2 Função do `bmad-config.json`  
+7.3 Função do `bmad-registry.json`  
+7.4 Diretório `agents/` e expansões  
 7.5 Backup e versionamento
 
-## MêÂ³dulo 8 ê¢â¬â Criando Projetos e Usando os Agentes
-8.1 Passo a passo da criaêÂ§êÂ£o de um projeto completo  
-8.2 Fluxo recomendado (Analyst ê¢â â PM ê¢â â Architect ê¢â â UX ê¢â â Dev ê¢â â QA)  
+## Módulo 8 – Criando Projetos e Usando os Agentes
+8.1 Passo a passo da criação de um projeto completo  
+8.2 Fluxo recomendado (Analyst → PM → Architect → UX → Dev → QA)  
 8.3 Exemplo: Criando um curso online  
-8.4 Como ajustar a automaêÂ§êÂ£o de cada agente
+8.4 Como ajustar a automação de cada agente
 
-## MêÂ³dulo 9 ê¢â¬â Modos de ExecuêÂ§êÂ£o
-9.1 Modo Manual ê¢â¬â Controle total  
-9.2 Modo Semi-automêÂ¡tico ê¢â¬â /bmad-master (assistido)  
-9.3 Modo AutomêÂ¡tico ê¢â¬â /bmad-master auto  
-9.4 Comparativo entre os trêÂªs modos  
+## Módulo 9 – Modos de Execução
+9.1 Modo Manual – Controle total  
+9.2 Modo Semi-automático – /bmad-master (assistido)  
+9.3 Modo Automático – /bmad-master auto  
+9.4 Comparativo entre os três modos  
 9.5 Quando usar cada um
 
-## MêÂ³dulo 10 ê¢â¬â AtualizaêÂ§êÂ£o do MêÂ©todo e ExpansêÂµes
-10.1 Atualizando o mêÂ©todo BMad (`update`, `update-check`)  
-10.2 Adicionando expansêÂµes (`add:expansion`)  
+## Módulo 10 – Atualização do Método e Expansões
+10.1 Atualizando o método BMad (`update`, `update-check`)  
+10.2 Adicionando expansões (`add:expansion`)  
 10.3 Removendo agentes antigos (`remove:agent`)  
-10.4 Verificando pacotes disponêÂ­veis (`list:expansions`)  
-10.5 Como instalar e manter novos mêÂ³dulos
+10.4 Verificando pacotes disponíveis (`list:expansions`)  
+10.5 Como instalar e manter novos módulos
 
-## MêÂ³dulo 11 ê¢â¬â AtualizaêÂ§êÂ£o e MigraêÂ§êÂ£o de Projetos
-11.1 Detectando versêÂµes antigas  
-11.2 Adaptando configuraêÂ§êÂµes e agentes  
-11.3 MigraêÂ§êÂ£o segura entre versêÂµes  
-11.4 Boas prêÂ¡ticas de manutenêÂ§êÂ£o contêÂ­nua
+## Módulo 11 – Atualização e Migração de Projetos
+11.1 Detectando versões antigas  
+11.2 Adaptando configurações e agentes  
+11.3 Migração segura entre versões  
+11.4 Boas práticas de manutenção contínua
 
-## MêÂ³dulo 12 ê¢â¬â DocumentaêÂ§êÂ£o e ReferêÂªncia TêÂ©cnica
+## Módulo 12 – Documentação e Referência Técnica
 12.1 Lista completa de comandos  
 12.2 Sintaxe de uso em IDEs  
-12.3 Estrutura de arquivos e parêÂ¢metros  
-12.4 FAQ e soluêÂ§êÂµes de erros comuns  
-12.5 Link oficial do repositêÂ³rio GitHub
+12.3 Estrutura de arquivos e parâmetros  
+12.4 FAQ e soluções de erros comuns  
+12.5 Link oficial do repositório GitHub
 
-## MêÂ³dulo 13 ê¢â¬â Casos de Uso Profissionais
-13.1 Advogados ê¢â¬â automaêÂ§êÂ£o de contratos e processos  
-13.2 MêÂ©dicos ê¢â¬â prontuêÂ¡rios e agendamentos inteligentes  
-13.3 Professores ê¢â¬â plataformas de correêÂ§êÂ£o automêÂ¡tica  
-13.4 Empreendedores ê¢â¬â landing pages e dashboards
+## Módulo 13 – Casos de Uso Profissionais
+13.1 Advogados – automação de contratos e processos  
+13.2 Médicos – prontuários e agendamentos inteligentes  
+13.3 Professores – plataformas de correção automática  
+13.4 Empreendedores – landing pages e dashboards
 
-## MêÂ³dulo 14 ê¢â¬â Playground e PrêÂ¡tica
+## Módulo 14 – Playground e Prática
 14.1 Terminal interativo BMad  
 14.2 Comandos de teste (status, list, help, etc.)  
 14.3 Feedback de erros e respostas simuladas  
-14.4 Desafios e mini-projetos de prêÂ¡tica
+14.4 Desafios e mini-projetos de prática
 
-## MêÂ³dulo 15 ê¢â¬â Suporte e Comunidade
+## Módulo 15 – Suporte e Comunidade
 15.1 Chatbot de ajuda contextual  
 15.2 Dicas de uso do assistente  
 15.3 Comunidade ARCKHÉ no GitHub  
-15.4 AtualizaêÂ§êÂµes e roadmap do projeto
+15.4 Atualizações e roadmap do projeto

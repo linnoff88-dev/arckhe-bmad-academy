@@ -1,78 +1,78 @@
-# ê°Å¸Â§Â­ ARCKHÉ BMad Academy ê¢â¬â Registro de AlteraêÂ§êÂµes e Melhorias
+# 🧭 ARCKHÉ BMad Academy – Registro de Alterações e Melhorias
 
 ### Objetivo
-Consolidar todas as mudanêÂ§as e aprimoramentos feitos apêÂ³s a criaêÂ§êÂ£o inicial do conteêÂºdo da Academy, para manter a documentaêÂ§êÂ£o têÂ©cnica sempre atualizada.
+Consolidar todas as mudanças e aprimoramentos feitos após a criação inicial do conteúdo da Academy, para manter a documentação técnica sempre atualizada.
 
 ---
 
-## 1. CapêÂ­tulo 2 ê¢â¬â InstalaêÂ§êÂ£o e InêÂ­cio
-**Tipo:** ExpansêÂ£o  
-**AlteraêÂ§êÂµes:**
-- Adicionados os têÂ³picos 4 e 5:
-  - 4. Como iniciar o BMad apêÂ³s a instalaêÂ§êÂ£o  
+## 1. Capítulo 2 – Instalação e Início
+**Tipo:** Expansão  
+**Alterações:**
+- Adicionados os tópicos 4 e 5:
+  - 4. Como iniciar o BMad após a instalação  
   - 5. O que fazer depois de instalar
-- InstruêÂ§êÂµes detalhadas para:
-  - Testar a instalaêÂ§êÂ£o com `npx bmad-method status`
-  - Listar agentes e expansêÂµes
+- Instruções detalhadas para:
+  - Testar a instalação com `npx bmad-method status`
+  - Listar agentes e expansões
   - Rodar comandos via terminal
   - Integrar o uso com IDEs (Claude, Cursor, Gemini)
-- Explicado que o BMad nêÂ£o ê¢â¬Åabreê¢â¬Â como app, êÂ© executado via terminal.
+- Explicado que o BMad não “abreê¢â¬Â como app, é executado via terminal.
 
 ---
 
-## 2. CapêÂ­tulo 3 ê¢â¬â Ordem dos Agentes
-**Tipo:** ReorganizaêÂ§êÂ£o  
-**AlteraêÂ§êÂµes:**
-- Nova ordem lêÂ³gica para refletir o fluxo de um projeto real:
+## 2. Capítulo 3 – Ordem dos Agentes
+**Tipo:** Reorganização  
+**Alterações:**
+- Nova ordem lógica para refletir o fluxo de um projeto real:
   1. Analyst  
   2. PM  
   3. Architect  
   4. UX-Expert  
   5. Dev  
   6. QA
-- ExplicaêÂ§êÂ£o do motivo dessa sequêÂªncia (planejamento ê¢â â execuêÂ§êÂ£o ê¢â â validaêÂ§êÂ£o).
-- Tabela de referêÂªncia atualizada com funêÂ§êÂ£o, tipo de tarefa e exemplo.
+- Explicação do motivo dessa sequência (planejamento → execução → validação).
+- Tabela de referência atualizada com função, tipo de tarefa e exemplo.
 
 ---
 
-## 3. CapêÂ­tulo 5 ê¢â¬â ExplicaêÂ§êÂ£o do comando ê¢â¬ÅAsê¢â¬Â
-**Tipo:** ExpansêÂ£o Conceitual  
-**AlteraêÂ§êÂµes:**
-- Explicado o significado do comando `As`: ê¢â¬ÅAtue comoê¢â¬Â.
-- Exemplos prêÂ¡ticos para cada agente (`As dev`, `As pm`, `As qa`, etc.)
+## 3. Capítulo 5 – Explicação do comando “Asê¢â¬Â
+**Tipo:** Expansão Conceitual  
+**Alterações:**
+- Explicado o significado do comando `As`: “Atue comoê¢â¬Â.
+- Exemplos práticos para cada agente (`As dev`, `As pm`, `As qa`, etc.)
 - Explicado como o BMad interpreta o comando internamente.
-- Analogia: ê¢â¬ÅO comando As êÂ© como chamar um especialista da sua equipe.ê¢â¬Â
+- Analogia: “O comando As é como chamar um especialista da sua equipe.ê¢â¬Â
 
 ---
 
-## 4. CapêÂ­tulo 10 e 11 ê¢â¬â Estrutura de Armazenamento e IntegraêÂ§êÂ£o
-**Tipo:** ExpansêÂ£o TêÂ©cnica  
-**AlteraêÂ§êÂµes:**
-- Adicionada explicaêÂ§êÂ£o de onde os arquivos e projetos sêÂ£o guardados:
+## 4. Capítulo 10 e 11 – Estrutura de Armazenamento e Integração
+**Tipo:** Expansão Técnica  
+**Alterações:**
+- Adicionada explicação de onde os arquivos e projetos são guardados:
   ```
   .bmad-core/
   projects/
   logs/
   ```
-- Detalhes do conteêÂºdo de cada diretêÂ³rio.
-- Explicado que os dados sêÂ£o locais, e a IDE apenas exibe.
-- DescriêÂ§êÂ£o do comportamento em diferentes sistemas operacionais.
-- Adicionada explicaêÂ§êÂ£o sobre versionamento e backup.
+- Detalhes do conteúdo de cada diretório.
+- Explicado que os dados são locais, e a IDE apenas exibe.
+- Descrição do comportamento em diferentes sistemas operacionais.
+- Adicionada explicação sobre versionamento e backup.
 
 ---
 
-## 5. IntegraêÂ§êÂ£o Claude Code + BMad
-**Tipo:** ExplicaêÂ§êÂ£o detalhada e ajuste prêÂ¡tico  
-**AlteraêÂ§êÂµes:**
-- Criada seêÂ§êÂ£o explicando diferenêÂ§a entre terminal e chat lateral:
+## 5. Integração Claude Code + BMad
+**Tipo:** Explicação detalhada e ajuste prático  
+**Alterações:**
+- Criada seção explicando diferença entre terminal e chat lateral:
   - Terminal: executa o BMad real.  
   - Chat: Claude apenas interpreta texto.
 - Fluxo visual:
   ```
-  UsuêÂ¡rio ê¢â â Claude (Chat) ê¢â â Terminal (npx) ê¢â â BMad ê¢â â Projeto/Arquivos
+  Usuário → Claude (Chat) → Terminal (npx) → BMad → Projeto/Arquivos
   ```
 - Explicado funcionamento do Claude Code com Node.js local.
-- Exemplo prêÂ¡tico:
+- Exemplo prático:
   ```
   npx bmad-method add project "app de agendamento"
   As pm, crie o PRD desse app
@@ -81,24 +81,24 @@ Consolidar todas as mudanêÂ§as e aprimoramentos feitos apêÂ³s a criaê
 ---
 
 ## 6. Uso do NPX
-**Tipo:** ExplicaêÂ§êÂ£o complementar  
-**AlteraêÂ§êÂµes:**
-- Explicado o que êÂ© `npx`, sua diferenêÂ§a do `npm` e por que o BMad o utiliza.
+**Tipo:** Explicação complementar  
+**Alterações:**
+- Explicado o que é `npx`, sua diferença do `npm` e por que o BMad o utiliza.
 - Exemplos de uso dentro e fora do Claude Code.
 - Comparativo de modos:
   | Modo | O que faz | Vantagem |
   |------|------------|----------|
-  | npx | Executa sem instalar | RêÂ¡pido e atualizado |
-  | npm install -g | Instala globalmente | UsêÂ¡vel offline |
+  | npx | Executa sem instalar | Rápido e atualizado |
+  | npm install -g | Instala globalmente | Usável offline |
 
 ---
 
-## 7. DependêÂªncia de LLM
-**Tipo:** ExpansêÂ£o de Arquitetura  
-**AlteraêÂ§êÂµes:**
-- Explicado que o BMad nêÂ£o êÂ© uma LLM ê¢â¬â êÂ© um framework que orquestra as LLMs.
+## 7. Dependência de LLM
+**Tipo:** Expansão de Arquitetura  
+**Alterações:**
+- Explicado que o BMad não é uma LLM — é um framework que orquestra as LLMs.
 - Descrito o que o BMad faz sem e com LLM.
-- Exemplo de configuraêÂ§êÂ£o `.env`:
+- Exemplo de configuração `.env`:
   ```
   OPENAI_API_KEY=sk-xxxx
   ANTHROPIC_API_KEY=sk-xxxx
@@ -119,40 +119,40 @@ Consolidar todas as mudanêÂ§as e aprimoramentos feitos apêÂ³s a criaê
 
 ---
 
-## 8. AtualizaêÂ§êÂ£o visual e sugestêÂµes
+## 8. Atualização visual e sugestões
 **Tipo:** Propostas para Academy  
-**AlteraêÂ§êÂµes:**
-- InclusêÂ£o de diagramas 16:9 mostrando:
+**Alterações:**
+- Inclusão de diagramas 16:9 mostrando:
   - Fluxo do NPX no ambiente local  
-  - IntegraêÂ§êÂ£o Claude ê¢â â Terminal ê¢â â BMad ê¢â â Estrutura de pastas  
-  - DiferenêÂ§a entre interpretar e executar comandos  
-  - Ciclo completo: **UsuêÂ¡rio ê¢â â IDE ê¢â â BMad ê¢â â LLM ê¢â â Projeto local**
-- Planejada criaêÂ§êÂ£o de grêÂ¡ficos interativos no site da Academy.
+  - Integração Claude ↔ Terminal ↔ BMad ↔ Estrutura de pastas  
+  - Diferença entre interpretar e executar comandos  
+  - Ciclo completo: **Usuário → IDE → BMad → LLM → Projeto local**
+- Planejada criação de gráficos interativos no site da Academy.
 
 ---
 
 ## 9. Playground (Aprimoramento Futuro)
-**Tipo:** EstruturaêÂ§êÂ£o visual e prêÂ¡tica  
-**AlteraêÂ§êÂµes:**
-- Planejada expansêÂ£o com categorias: BêÂ¡sico, IntermediêÂ¡rio, AvanêÂ§ado e Profissional.  
-- Cada nêÂ­vel conterêÂ¡ exemplos reais de comandos e simulaêÂ§êÂµes.  
-- IntegraêÂ§êÂ£o futura com logs do `.bmad-core` para salvar progresso.
+**Tipo:** Estruturação visual e prática  
+**Alterações:**
+- Planejada expansão com categorias: Básico, Intermediário, Avançado e Profissional.  
+- Cada nível conterá exemplos reais de comandos e simulações.  
+- Integração futura com logs do `.bmad-core` para salvar progresso.
 
 ---
 
-## 10. ConclusêÂ£o Geral
-O BMad foi consolidado como framework hêÂ­brido, rodando localmente e integrado a LLMs externas e IDEs.  
+## 10. Conclusão Geral
+O BMad foi consolidado como framework híbrido, rodando localmente e integrado a LLMs externas e IDEs.  
 A Academy cobre:
-- Conceitos têÂ©cnicos e prêÂ¡ticos  
-- IntegraêÂ§êÂ£o com Claude, Cursor e LLMs  
+- Conceitos técnicos e práticos  
+- Integração com Claude, Cursor e LLMs  
 - Estrutura local e versionamento  
-- VisualizaêÂ§êÂ£o didêÂ¡tica interativa.
+- Visualização didática interativa.
 
 ---
 
 **Resumo:**  
-Essas alteraêÂ§êÂµes tornaram o curso mais completo e prêÂ¡tico, ajudando o aluno a compreender:
-1. O funcionamento têÂ©cnico do BMad.  
-2. A interaêÂ§êÂ£o entre IA, terminal e estrutura local.  
-3. O papel do `npx`, do comando ê¢â¬ÅAsê¢â¬Â e das LLMs.  
-4. A aplicaêÂ§êÂ£o real do mêÂ©todo em qualquer ambiente.
+Essas alterações tornaram o curso mais completo e prático, ajudando o aluno a compreender:
+1. O funcionamento técnico do BMad.  
+2. A interação entre IA, terminal e estrutura local.  
+3. O papel do `npx`, do comando “Asê¢â¬Â e das LLMs.  
+4. A aplicação real do método em qualquer ambiente.

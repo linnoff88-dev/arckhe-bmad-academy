@@ -1,67 +1,67 @@
 # CHANGELOG - BMAD Academy v2.2.0
 
-## ê°Å¸Å¡â¬ VersêÂ£o 2.2.0 - ExpansêÂ£o Profissional (Janeiro 2025)
+## 🚀 Versão 2.2.0 - Expansão Profissional (Janeiro 2025)
 
-### ê°Å¸âÅ  Resumo
-AtualizaêÂ§êÂ£o de **15 para 17 liêÂ§êÂµes**, adicionando conteêÂºdo profissional sobre QA Test Architect e Workflow completo do BMAD Method.
+### 📊 Resumo
+Atualização de **15 para 17 lições**, adicionando conteúdo profissional sobre QA Test Architect e Workflow completo do BMAD Method.
 
 ---
 
-## ê¢ÅÂ¨ Novas Funcionalidades
+## ✨ Novas Funcionalidades
 
-### ê°Å¸âÅ¡ Novas LiêÂ§êÂµes
+### 📚 Novas Lições
 
-#### LiêÂ§êÂ£o 16: QA Test Architect (AvanêÂ§ado)
-- ê¢Åâ¦ ExplicaêÂ§êÂ£o completa dos 6 comandos QA avanêÂ§ados:
-  - `*risk` - AnêÂ¡lise de riscos antes de codificar
-  - `*design` - EstratêÂ©gia de testes baseada em riscos
+#### Lição 16: QA Test Architect (Avançado)
+- ✅ Explicação completa dos 6 comandos QA avançados:
+  - `*risk` - Análise de riscos antes de codificar
+  - `*design` - Estratégia de testes baseada em riscos
   - `*trace` - Rastreamento de requisitos
   - `*nfr` - Non-Functional Requirements (Security, Performance, Reliability, Maintainability)
-  - `*review` - RevisêÂ£o completa + refactoring ativo
+  - `*review` - Revisão completa + refactoring ativo
   - `*gate` - Quality Gate decision
-- ê¢Åâ¦ Quality Gates explicados (PASS/CONCERNS/FAIL/WAIVED)
-- ê¢Åâ¦ Scoring de riscos (1-9 scale)
-- ê¢Åâ¦ Fluxo completo: Antes ê¢â â Durante ê¢â â Depois do desenvolvimento
+- ✅ Quality Gates explicados (PASS/CONCERNS/FAIL/WAIVED)
+- ✅ Scoring de riscos (1-9 scale)
+- ✅ Fluxo completo: Antes → Durante → Depois do desenvolvimento
 
-#### LiêÂ§êÂ£o 17: Workflow Completo BMad
-- ê¢Åâ¦ Workflow profissional em 3 fases:
+#### Lição 17: Workflow Completo BMad
+- ✅ Workflow profissional em 3 fases:
   1. **PLANNING** - Criar PRD e Architecture (Web UI recomendado)
-  2. **SHARDING** - Dividir docs em êÂ©picos e stories (IDE)
+  2. **SHARDING** - Dividir docs em épicos e stories (IDE)
   3. **DEVELOPMENT** - Implementar story por story (IDE)
-- ê¢Åâ¦ Passo a passo detalhado de cada fase
-- ê¢Åâ¦ Quando usar cada agente
-- ê¢Åâ¦ Estrutura de arquivos gerada
-- ê¢Åâ¦ Loop de desenvolvimento iterativo
-- ê¢Åâ¦ Exemplos por tamanho de projeto (pequeno/mêÂ©dio/grande)
+- ✅ Passo a passo detalhado de cada fase
+- ✅ Quando usar cada agente
+- ✅ Estrutura de arquivos gerada
+- ✅ Loop de desenvolvimento iterativo
+- ✅ Exemplos por tamanho de projeto (pequeno/médio/grande)
 
 ---
 
-## ê°Å¸ââ AtualizaêÂ§êÂµes de ConteêÂºdo
+## 📖 Atualizações de Conteúdo
 
-### LiêÂ§êÂ£o 2: Instalando o BMad
+### Lição 2: Instalando o BMad
 **Antes:** 4 IDEs mencionadas
 **Depois:** 8 IDEs oficialmente suportadas
 
-- ê¢Åâ¦ Claude Code (VS Code + Claude) - Sintaxe: `/agente`
-- ê¢Åâ¦ Cursor (IDE com IA) - Sintaxe: `@agente`
-- ê¢Åâ¦ VS Code + Copilot - Sintaxe: `@agente`
-- ê¢Åâ¦ **NOVO:** Windsurf (Codeium) - Sintaxe: `@agente`
-- ê¢Åâ¦ Gemini (Google AI Studio)
-- ê¢Åâ¦ **NOVO:** OpenCode (via opencode.jsonc)
-- ê¢Åâ¦ **NOVO:** Codex CLI (Terminal)
-- ê¢Åâ¦ **NOVO:** Codex Web (GitHub Web via AGENTS.md)
+- ✅ Claude Code (VS Code + Claude) - Sintaxe: `/agente`
+- ✅ Cursor (IDE com IA) - Sintaxe: `@agente`
+- ✅ VS Code + Copilot - Sintaxe: `@agente`
+- ✅ **NOVO:** Windsurf (Codeium) - Sintaxe: `@agente`
+- ✅ Gemini (Google AI Studio)
+- ✅ **NOVO:** OpenCode (via opencode.jsonc)
+- ✅ **NOVO:** Codex CLI (Terminal)
+- ✅ **NOVO:** Codex Web (GitHub Web via AGENTS.md)
 
 **Melhorias:**
-- ê¢Åâ¦ ExplicaêÂ§êÂ£o de sintaxe @ vs / por IDE
-- ê¢Åâ¦ Exemplos prêÂ¡ticos em diferentes IDEs
-- ê¢Åâ¦ Nota sobre linguagem natural ("As agente,") funcionar em todas
+- ✅ Explicação de sintaxe @ vs / por IDE
+- ✅ Exemplos práticos em diferentes IDEs
+- ✅ Nota sobre linguagem natural ("As agente,") funcionar em todas
 
-### LiêÂ§êÂ£o 3: Conhecendo os Agentes
+### Lição 3: Conhecendo os Agentes
 **Antes:** 6 agentes principais
 **Depois:** 10 agentes documentados
 
-**6 Agentes Principais (Workflow PadrêÂ£o):**
-1. analyst (Analista de NegêÂ³cios)
+**6 Agentes Principais (Workflow Padrão):**
+1. analyst (Analista de Negócios)
 2. pm (Gerente de Produto)
 3. architect (Arquiteto de Software)
 4. ux-expert (Designer UX/UI)
@@ -69,31 +69,31 @@ AtualizaêÂ§êÂ£o de **15 para 17 liêÂ§êÂµes**, adicionando co
 6. qa (Quality Assurance)
 
 **4 Agentes Especializados Adicionais (NOVOS):**
-7. **writer** (Escritor TêÂ©cnico) - DocumentaêÂ§êÂ£o, READMEs, tutoriais
-8. **data-scientist** (Cientista de Dados) - AnêÂ¡lise de dados, ML, visualizaêÂ§êÂµes
-9. **SM** (Scrum Master) - Gerencia stories, sprints, divide êÂ©picos
-10. **PO** (Product Owner) - Valida docs, faz sharding (PRD ê¢â â êÂ©picos/stories)
+7. **writer** (Escritor Técnico) - Documentação, READMEs, tutoriais
+8. **data-scientist** (Cientista de Dados) - Análise de dados, ML, visualizações
+9. **SM** (Scrum Master) - Gerencia stories, sprints, divide épicos
+10. **PO** (Product Owner) - Valida docs, faz sharding (PRD → épicos/stories)
 
 **Melhorias:**
-- ê¢Åâ¦ TêÂ­tulo atualizado: "Os Agentes do BMad Method"
-- ê¢Åâ¦ SeêÂ§êÂ£o "6 Agentes Principais (Workflow PadrêÂ£o)"
-- ê¢Åâ¦ Nova seêÂ§êÂ£o "Agentes Especializados Adicionais"
-- ê¢Åâ¦ Nota explicativa sobre SM e PO (workflows avanêÂ§ados)
-- ê¢Åâ¦ Ordem dos agentes mantida corretamente
+- ✅ Título atualizado: "Os Agentes do BMad Method"
+- ✅ Seção "6 Agentes Principais (Workflow Padrão)"
+- ✅ Nova seção "Agentes Especializados Adicionais"
+- ✅ Nota explicativa sobre SM e PO (workflows avançados)
+- ✅ Ordem dos agentes mantida corretamente
 
 ---
 
-## ê°Å¸âÂ¬ Knowledge Base Expandida (knowledge.js)
+## 💬 Knowledge Base Expandida (knowledge.js)
 
-**Antes:** 11 têÂ³picos | **Depois:** 16 têÂ³picos (+5 novos)
+**Antes:** 11 tópicos | **Depois:** 16 tópicos (+5 novos)
 
-### Novos TêÂ³picos Adicionados:
+### Novos Tópicos Adicionados:
 
 #### 1. `qa_advanced`
-**Keywords:** qa avanêÂ§ado, test architect, quality gate, risk, *risk, *design, test strategy
+**Keywords:** qa avançado, test architect, quality gate, risk, *risk, *design, test strategy
 
-**ConteêÂºdo:**
-- Comandos QA avanêÂ§ados (*risk, *design, *trace, *nfr, *review, *gate)
+**Conteúdo:**
+- Comandos QA avançados (*risk, *design, *trace, *nfr, *review, *gate)
 - Quando usar cada comando (antes/durante/depois)
 - Sintaxe de uso
 - Quality Gates (PASS/CONCERNS/FAIL/WAIVED)
@@ -101,17 +101,17 @@ AtualizaêÂ§êÂ£o de **15 para 17 liêÂ§êÂµes**, adicionando co
 #### 2. `workflow`
 **Keywords:** workflow, fluxo, processo, como funciona, ordem certa
 
-**ConteêÂºdo:**
+**Conteúdo:**
 - Workflow completo em 3 fases (Planning, Sharding, Development)
 - Passo a passo detalhado
-- DiferenêÂ§as por tamanho de projeto
+- Diferenças por tamanho de projeto
 
 #### 3. `sharding`
 **Keywords:** sharding, shard, dividir, epics, stories, epic, story
 
-**ConteêÂºdo:**
-- O que êÂ© sharding (dividir docs grandes)
-- Por que êÂ© necessêÂ¡rio
+**Conteúdo:**
+- O que é sharding (dividir docs grandes)
+- Por que é necessário
 - Como funciona
 - Estrutura de arquivos gerada
 - Comandos PO para sharding
@@ -119,59 +119,59 @@ AtualizaêÂ§êÂ£o de **15 para 17 liêÂ§êÂµes**, adicionando co
 #### 4. `sm_po`
 **Keywords:** sm, scrum master, po, product owner, stories, sprint
 
-**ConteêÂºdo:**
+**Conteúdo:**
 - Scrum Master (SM) - papel e uso
 - Product Owner (PO) - papel e uso
 - Quando usar cada um
-- Workflow: Planning ê¢â â PO valida ê¢â â PO shard ê¢â â SM cria stories ê¢â â Dev implementa
+- Workflow: Planning → PO valida → PO shard → SM cria stories → Dev implementa
 
 #### 5. `quality_gates`
 **Keywords:** quality gate, gate, pass, fail, concerns, waived
 
-**ConteêÂºdo:**
-- O que sêÂ£o Quality Gates
-- Status possêÂ­veis (PASS/CONCERNS/FAIL/WAIVED)
-- Quando êÂ© criado
+**Conteúdo:**
+- O que são Quality Gates
+- Status possíveis (PASS/CONCERNS/FAIL/WAIVED)
+- Quando é criado
 - Onde fica (docs/qa/gates/)
 - Como usar no workflow
 
-#### TêÂ³pico Atualizado: `ides`
+#### Tópico Atualizado: `ides`
 **Antes:** 6 IDEs | **Depois:** 8 IDEs
 
-- ê¢Åâ¦ Lista completa atualizada
-- ê¢Åâ¦ Sintaxe especêÂ­fica por IDE (/, @, linguagem natural)
-- ê¢Åâ¦ Notas sobre compatibilidade
+- ✅ Lista completa atualizada
+- ✅ Sintaxe específica por IDE (/, @, linguagem natural)
+- ✅ Notas sobre compatibilidade
 
 ---
 
-## ê°Å¸âÂ README Atualizado
+## 📝 README Atualizado
 
 ### Badges
-- ê¢Åâ¦ VersêÂ£o: 2.1.0 ê¢â â **2.2.0**
+- ✅ Versão: 2.1.0 → **2.2.0**
 
 ### Tutorial Completo
-- ê¢Åâ¦ TêÂ­tulo: "15 LiêÂ§êÂµes Revisadas" ê¢â â **"17 LiêÂ§êÂµes - v2.2"**
-- ê¢Åâ¦ Adicionadas liêÂ§êÂµes 16 e 17 na lista numerada
+- ✅ Título: "15 Lições Revisadas" → **"17 Lições - v2.2"**
+- ✅ Adicionadas lições 16 e 17 na lista numerada
 
-### EstatêÂ­sticas do Projeto
-| MêÂ©trica | v2.1 | v2.2 | MudanêÂ§a |
+### Estatísticas do Projeto
+| Métrica | v2.1 | v2.2 | Mudança |
 |---------|------|------|---------|
-| LiêÂ§êÂµes | 15 | **17** | +2 |
+| Lições | 15 | **17** | +2 |
 | Agentes | 8+ | **10+** | +2-4 |
 
 ### Roadmap
-- ê¢Åâ¦ VersêÂ£o 2.1 marcada como ê¢Åâ¦ completa
-- ê¢Åâ¦ **VersêÂ£o 2.2 ê¢Åâ¦ (Atual)** criada com 10 itens completados
-- ê¢Åâ¦ VersêÂ£o 2.3 planejada (prêÂ³xima)
+- ✅ Versão 2.1 marcada como ✅ completa
+- ✅ **Versão 2.2 ✅ (Atual)** criada com 10 itens completados
+- ✅ Versão 2.3 planejada (próxima)
 
-### êÅ¡ltima AtualizaêÂ§êÂ£o
-- ê¢Åâ¦ VersêÂ£o atualizada: 2.1.0 ê¢â â **2.2.0**
+### Última Atualização
+- ✅ Versão atualizada: 2.1.0 → **2.2.0**
 
 ---
 
-## ê°Å¸âÅ  EstatêÂ­sticas de CêÂ³digo
+## 📊 Estatísticas de Código
 
-| Arquivo | Linhas v2.1 | Linhas v2.2 | DiferenêÂ§a |
+| Arquivo | Linhas v2.1 | Linhas v2.2 | Diferença |
 |---------|-------------|-------------|-----------|
 | `lessons.js` | 1.901 | **2.007** | +106 |
 | `knowledge.js` | 213 | **413** | +200 |
@@ -179,49 +179,49 @@ AtualizaêÂ§êÂ£o de **15 para 17 liêÂ§êÂµes**, adicionando co
 
 ---
 
-## ê¢Åâ¦ ValidaêÂ§êÂ£o
+## ✅ Validação
 
-- ê¢Åâ¦ **lessons.js** - Sintaxe JavaScript OK
-- ê¢Åâ¦ **knowledge.js** - Sintaxe JavaScript OK
-- ê¢Åâ¦ **README.md** - Markdown OK
-- ê¢Åâ¦ **17 liêÂ§êÂµes** confirmadas
-- ê¢Åâ¦ **VersêÂ£o 2.2.0** aplicada em todos os arquivos
+- ✅ **lessons.js** - Sintaxe JavaScript OK
+- ✅ **knowledge.js** - Sintaxe JavaScript OK
+- ✅ **README.md** - Markdown OK
+- ✅ **17 lições** confirmadas
+- ✅ **Versão 2.2.0** aplicada em todos os arquivos
 
 ---
 
-## ê°Å¸Å½Â¯ Gaps Corrigidos
+## 🎯 Gaps Corrigidos
 
-ComparaêÂ§êÂ£o com o **User Guide oficial** do BMAD Method:
+Comparação com o **User Guide oficial** do BMAD Method:
 
-### ê¢Åâ¦ Corrigido
-1. ê¢Åâ¦ Comandos QA avanêÂ§ados (*risk, *design, *trace, *nfr, *review, *gate)
-2. ê¢Åâ¦ Agentes SM e PO documentados
-3. ê¢Åâ¦ Agentes writer e data-scientist adicionados
-4. ê¢Åâ¦ 8 IDEs suportadas (antes apenas 4)
-5. ê¢Åâ¦ Sintaxe @ vs / explicada
-6. ê¢Åâ¦ Workflow completo em 3 fases
-7. ê¢Åâ¦ Conceito de Sharding explicado
-8. ê¢Åâ¦ Quality Gates documentados
-9. ê¢Åâ¦ Ordem correta dos agentes mantida
-10. ê¢Åâ¦ NFR Assessment explicado
+### ✅ Corrigido
+1. ✅ Comandos QA avançados (*risk, *design, *trace, *nfr, *review, *gate)
+2. ✅ Agentes SM e PO documentados
+3. ✅ Agentes writer e data-scientist adicionados
+4. ✅ 8 IDEs suportadas (antes apenas 4)
+5. ✅ Sintaxe @ vs / explicada
+6. ✅ Workflow completo em 3 fases
+7. ✅ Conceito de Sharding explicado
+8. ✅ Quality Gates documentados
+9. ✅ Ordem correta dos agentes mantida
+10. ✅ NFR Assessment explicado
 
-### ê°Å¸âÅ Pendente para v2.3
-- [ ] MêÂ³dulos playground 14 e 15 (QA Test Architect e Workflow)
-- [ ] LiêÂ§êÂ£o 4 expandida com comandos dos agentes
-- [ ] Sistema de progresso do usuêÂ¡rio
+### 🔜 Pendente para v2.3
+- [ ] Módulos playground 14 e 15 (QA Test Architect e Workflow)
+- [ ] Lição 4 expandida com comandos dos agentes
+- [ ] Sistema de progresso do usuário
 - [ ] Screenshots e demos
 
 ---
 
-## ê°Å¸Å¡â¬ Como Atualizar
+## 🚀 Como Atualizar
 
-Se vocêÂª jêÂ¡ tem a v2.1 instalada:
+Se você já tem a v2.1 instalada:
 
 ```bash
-# 1. Pull das atualizaêÂ§êÂµes
+# 1. Pull das atualizações
 git pull origin main
 
-# 2. NêÂ£o hêÂ¡ dependêÂªncias para instalar (apenas HTML/CSS/JS)
+# 2. Não há dependências para instalar (apenas HTML/CSS/JS)
 
 # 3. Abra no navegador
 start index.html  # Windows
@@ -229,21 +229,21 @@ start index.html  # Windows
 
 ---
 
-## ê°Å¸â¢Â Agradecimentos
+## 🙏 Agradecimentos
 
 - **BMAD Method Oficial** - [github.com/bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
-- **User Guide** - Por fornecer a documentaêÂ§êÂ£o completa do workflow
+- **User Guide** - Por fornecer a documentação completa do workflow
 - **Comunidade BMAD** - Discord: [discord.gg/gk8jAdXWmj](https://discord.gg/gk8jAdXWmj)
 - **Claude Code** - Ferramenta usada no desenvolvimento
 
 ---
 
-## ê°Å¸âÅ¾ Suporte
+## 📞 Suporte
 
-- ê°Å¸âÂ¬ Discord oficial: `discord.gg/gk8jAdXWmj`
-- ê°Å¸Ââº Issues: [github.com/linnoff88-dev/arckhe-bmad-academy/issues](https://github.com/linnoff88-dev/arckhe-bmad-academy/issues)
-- ê°Å¸âÂ§ Email: linnoff88-dev@gmail.com
+- 💬 Discord oficial: `discord.gg/gk8jAdXWmj`
+- 🐛 Issues: [github.com/linnoff88-dev/BMAD-Academy/issues](https://github.com/inematds/BMAD-Academy/issues)
+- 📧 Email: linnoff88-dev@gmail.com
 
 ---
 
-**Desenvolvido por ARCKHÉ | Janeiro 2025**
+**Desenvolvido por ARCKHÉ AI | Janeiro 2025**

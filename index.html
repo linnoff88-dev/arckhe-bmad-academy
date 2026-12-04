@@ -1,54 +1,25 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARCKHÉ BMad Academy - Aprenda a criar soluêÂ§êÂµes com IA</title>
+    <title>ARCKHÉ AI BMad Academy - Aprenda a criar soluções com IA</title>
     <link rel="stylesheet" href="css/style.css">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 </head>
 <body>
     <div class="container">
         <!-- Header -->
         <header class="header">
             <div class="header-title-row">
-                <h1>ARCKHÉ BMad Academy</h1>
+                <h1>ARCKHÉ AI BMad Academy</h1>
                 <span class="version-badge">v2.2.0</span>
             </div>
-            <p class="tagline">Crie soluêÂ§êÂµes com IA sem ser programador</p>
+            <p class="tagline">Crie soluções com IA sem ser programador</p>
         </header>
 
         <!-- Navigation -->
         <nav class="nav">
-            <button class="nav-btn active" data-section="home">InêÂ­cio</button>
+            <button class="nav-btn active" data-section="home">Início</button>
             <button class="nav-btn" data-section="tutorial">Tutorial</button>
             <button class="nav-btn" data-section="playground">Playground</button>
         </nav>
@@ -58,34 +29,34 @@
             <!-- Home Section -->
             <section id="home" class="section active">
                 <div class="hero">
-                    <h2>O que êÂ© BMad Method?</h2>
+                    <h2>O que é BMad Method?</h2>
                     <p class="hero-text">
-                        BMad êÂ© um framework que permite vocêÂª criar soluêÂ§êÂµes usando agentes de InteligêÂªncia Artificial,
-                        mesmo sem conhecimento têÂ©cnico. êâ° como ter uma equipe de especialistas trabalhando para vocêÂª.
+                        BMad é um framework que permite você criar soluções usando agentes de Inteligência Artificial,
+                        mesmo sem conhecimento técnico. É como ter uma equipe de especialistas trabalhando para você.
                     </p>
 
                     <div class="features">
                         <div class="feature-card" onclick="goToLesson(2)">
-                            <div class="feature-icon">ê°Å¸Â¤â</div>
+                            <div class="feature-icon">🤖</div>
                             <h3>Agentes Inteligentes</h3>
                             <p>Use especialistas virtuais: desenvolvedores, designers, gerentes de projeto</p>
-                            <div class="feature-cta">Clique para saber mais ê¢â â</div>
+                            <div class="feature-cta">Clique para saber mais →</div>
                         </div>
                         <div class="feature-card" onclick="goToLesson(3)">
-                            <div class="feature-icon">ê¢Å¡Â¡</div>
-                            <h3>RêÂ¡pido e FêÂ¡cil</h3>
-                            <p>Crie projetos complexos em minutos, nêÂ£o semanas</p>
-                            <div class="feature-cta">Clique para saber mais ê¢â â</div>
+                            <div class="feature-icon">⚡</div>
+                            <h3>Rápido e Fácil</h3>
+                            <p>Crie projetos complexos em minutos, não semanas</p>
+                            <div class="feature-cta">Clique para saber mais →</div>
                         </div>
                         <div class="feature-card" onclick="goToLesson(5)">
-                            <div class="feature-icon">ê°Å¸Å½Â¯</div>
-                            <h3>Para VocêÂª</h3>
-                            <p>Advogados, mêÂ©dicos, professores - qualquer profissêÂ£o</p>
-                            <div class="feature-cta">Clique para saber mais ê¢â â</div>
+                            <div class="feature-icon">🎯</div>
+                            <h3>Para Você</h3>
+                            <p>Advogados, médicos, professores - qualquer profissão</p>
+                            <div class="feature-cta">Clique para saber mais →</div>
                         </div>
                     </div>
 
-                    <button class="cta-button" onclick="startTutorial()">ComeêÂ§ar Agora</button>
+                    <button class="cta-button" onclick="startTutorial()">Começar Agora</button>
                 </div>
             </section>
 
@@ -93,19 +64,19 @@
             <section id="tutorial" class="section">
                 <div class="tutorial-container">
                     <div class="tutorial-sidebar">
-                        <h3>LiêÂ§êÂµes</h3>
+                        <h3>Lições</h3>
                         <div id="lesson-list" class="lesson-list"></div>
                     </div>
 
                     <div class="tutorial-content">
                         <div id="lesson-content" class="lesson-content">
-                            <h2>Selecione uma liêÂ§êÂ£o</h2>
-                            <p>Escolha uma liêÂ§êÂ£o no menu êÂ  esquerda para comeêÂ§ar.</p>
+                            <h2>Selecione uma lição</h2>
+                            <p>Escolha uma lição no menu à esquerda para começar.</p>
                         </div>
 
                         <div class="lesson-navigation">
-                            <button id="prev-lesson" class="lesson-nav-btn" onclick="previousLesson()">ê¢â Â Anterior</button>
-                            <button id="next-lesson" class="lesson-nav-btn" onclick="nextLesson()">PrêÂ³ximo ê¢â â</button>
+                            <button id="prev-lesson" class="lesson-nav-btn" onclick="previousLesson()">← Anterior</button>
+                            <button id="next-lesson" class="lesson-nav-btn" onclick="nextLesson()">Próximo →</button>
                         </div>
                     </div>
                 </div>
@@ -114,35 +85,35 @@
             <!-- Playground Section -->
             <section id="playground" class="section">
                 <div class="playground-full-container">
-                    <h2 style="text-align: center; margin-bottom: 10px;">ê°Å¸Å½Â® Playground Interativo</h2>
-                    <p style="text-align: center; margin-bottom: 20px; color: var(--text-muted);">13 mêÂ³dulos prêÂ¡ticos ê¢â¬Â¢ 56+ têÂ³picos ê¢â¬Â¢ Desafios interativos</p>
+                    <h2 style="text-align: center; margin-bottom: 10px;">🎮 Playground Interativo</h2>
+                    <p style="text-align: center; margin-bottom: 20px; color: var(--text-muted);">13 módulos práticos • 56+ tópicos • Desafios interativos</p>
 
                     <div class="playground-layout">
-                        <!-- Sidebar de MêÂ³dulos -->
+                        <!-- Sidebar de Módulos -->
                         <div class="playground-sidebar">
-                            <h3>ê°Å¸âÅ¡ MêÂ³dulos</h3>
+                            <h3>📚 Módulos</h3>
                             <div class="module-filter">
                                 <button class="filter-btn active" onclick="filterModules('all')">Todos (13)</button>
-                                <button class="filter-btn" onclick="filterModules('basico')">BêÂ¡sico (2)</button>
+                                <button class="filter-btn" onclick="filterModules('basico')">Básico (2)</button>
                                 <button class="filter-btn" onclick="filterModules('intermediario')">Inter (3)</button>
-                                <button class="filter-btn" onclick="filterModules('avancado')">AvanêÂ§ (3)</button>
+                                <button class="filter-btn" onclick="filterModules('avancado')">Avanç (3)</button>
                                 <button class="filter-btn" onclick="filterModules('profissional')">Pro (5)</button>
                             </div>
                             <div id="module-list" class="module-list"></div>
                         </div>
 
-                        <!-- êÂrea Principal -->
+                        <!-- Área Principal -->
                         <div class="playground-main">
                             <!-- Terminal -->
                             <div class="terminal">
                                 <div class="terminal-header">
-                                    <span class="terminal-title">ê°Å¸âÂ» Terminal BMad</span>
-                                    <button class="terminal-clear" onclick="clearTerminal()">ê°Å¸ââê¯Â¸Â Limpar</button>
+                                    <span class="terminal-title">💻 Terminal BMad</span>
+                                    <button class="terminal-clear" onclick="clearTerminal()">🗑️ Limpar</button>
                                 </div>
                                 <div id="terminal-output" class="terminal-output">
-                                    <div class="terminal-line success">$ Bem-vindo ao Playground Expandido da ARCKHÉ BMad Academy!</div>
-                                    <div class="terminal-line info">$ Explore 13 mêÂ³dulos, complete desafios e domine o BMad Method.</div>
-                                    <div class="terminal-line">$ Selecione um mêÂ³dulo êÂ  esquerda para comeêÂ§ar.</div>
+                                    <div class="terminal-line success">$ Bem-vindo ao Playground Expandido da ARCKHÉ AI BMad Academy!</div>
+                                    <div class="terminal-line info">$ Explore 13 módulos, complete desafios e domine o BMad Method.</div>
+                                    <div class="terminal-line">$ Selecione um módulo à esquerda para começar.</div>
                                 </div>
                                 <div class="terminal-input-container">
                                     <span class="terminal-prompt">$</span>
@@ -150,17 +121,17 @@
                                 </div>
                             </div>
 
-                            <!-- MêÂ³dulo Ativo -->
+                            <!-- Módulo Ativo -->
                             <div id="module-content" class="module-content">
                                 <div class="module-placeholder">
-                                    <h3>ê°Å¸âË Selecione um mêÂ³dulo</h3>
-                                    <p>Escolha um mêÂ³dulo na lista êÂ  esquerda para ver os têÂ³picos e desafios.</p>
+                                    <h3>👈 Selecione um módulo</h3>
+                                    <p>Escolha um módulo na lista à esquerda para ver os tópicos e desafios.</p>
                                 </div>
                             </div>
 
-                            <!-- Exemplos RêÂ¡pidos -->
+                            <!-- Exemplos Rápidos -->
                             <div class="examples-compact">
-                                <h4>ê¢Å¡Â¡ Exemplos RêÂ¡pidos</h4>
+                                <h4>⚡ Exemplos Rápidos</h4>
                                 <div class="example-grid">
                                     <button class="example-btn-compact" onclick="runExample('status')">status</button>
                                     <button class="example-btn-compact" onclick="runExample('list')">list:agents</button>
@@ -178,35 +149,35 @@
 
         <!-- Footer -->
         <footer class="footer">
-            <p>ARCKHÉ BMad Academy - Aprenda a criar com IA êÂ© 2025</p>
+            <p>ARCKHÉ AI BMad Academy - Aprenda a criar com IA © 2025</p>
         </footer>
     </div>
 
     <!-- Chat Bot -->
     <div id="chat-widget">
         <button id="chat-toggle" class="chat-toggle" onclick="toggleChat()">
-            <span id="chat-icon">ê°Å¸âÂ¬</span>
+            <span id="chat-icon">💬</span>
         </button>
 
         <div id="chat-window" class="chat-window">
             <div class="chat-header">
-                <h3>ê°Å¸âÂ¬ Assistente BMad</h3>
-                <button class="chat-close" onclick="toggleChat()">ê¢Åâ¢</button>
+                <h3>💬 Assistente BMad</h3>
+                <button class="chat-close" onclick="toggleChat()">✕</button>
             </div>
 
             <div id="chat-messages" class="chat-messages">
                 <div class="chat-message bot">
                     <div class="message-content">
-                        OlêÂ¡! Sou seu assistente da ARCKHÉ BMad Academy. Tire suas dêÂºvidas sobre o BMad Method!
+                        Olá! Sou seu assistente da ARCKHÉ AI BMad Academy. Tire suas dúvidas sobre o BMad Method!
                     </div>
                 </div>
                 <div class="chat-message bot">
                     <div class="message-content">
                         Experimente perguntar:
-                        <br>ê¢â¬Â¢ O que êÂ© BMad?
-                        <br>ê¢â¬Â¢ Como instalar?
-                        <br>ê¢â¬Â¢ Quais sêÂ£o os agentes?
-                        <br>ê¢â¬Â¢ Como criar meu primeiro projeto?
+                        <br>• O que é BMad?
+                        <br>• Como instalar?
+                        <br>• Quais são os agentes?
+                        <br>• Como criar meu primeiro projeto?
                     </div>
                 </div>
             </div>
