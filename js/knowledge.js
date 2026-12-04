@@ -1,242 +1,159 @@
-// Base de conhecimento do BMad
-const knowledgeBase = {
-    // Informações gerais
-    about: {
-        keywords: ['o que é', 'que é', 'definiçêo', 'sobre', 'bmad', 'explicar'],
-        answer: `O BMad Method é um framework universal de agentes de IA que permite qualquer pessoa criar soluções complexas sem precisar ser programador. É como ter uma equipe completa de especialistas (desenvolvedores, designers, gerentes) trabalhando para você através de comandos simples.`
-    },
-
-    // Instalaçêo
-    install: {
-        keywords: ['instalar', 'instalaçêo', 'como instalar', 'setup', 'começar'],
-        answer: `Para instalar o BMad:
+const knowledgeBase={about:{keywords:["o que \xE9","que \xE9","defini\xE7\xEAo","sobre","bmad","explicar"],answer:"O BMad Method \xE9 um framework universal de agentes de IA que permite qualquer pessoa criar solu\xE7\xF5es complexas sem precisar ser programador. \xC9 como ter uma equipe completa de especialistas (desenvolvedores, designers, gerentes) trabalhando para voc\xEA atrav\xE9s de comandos simples."},install:{keywords:["instalar","instala\xE7\xEAo","como instalar","setup","come\xE7ar"],answer:`Para instalar o BMad:
 
 1. Verifique se tem Node.js: node --version
 2. Execute: npx bmad-method status
 3. Instale no projeto: npx bmad-method install
-4. Siga as instruções para selecionar os agentes
+4. Siga as instru\xE7\xF5es para selecionar os agentes
 
-O instalador é interativo e deve ser executado manualmente no terminal.`
-    },
+O instalador \xE9 interativo e deve ser executado manualmente no terminal.`},commands:{keywords:["comandos","comando","como usar","usage","sintaxe"],answer:`Comandos principais do BMad:
 
-    // Comandos
-    commands: {
-        keywords: ['comandos', 'comando', 'como usar', 'usage', 'sintaxe'],
-        answer: `Comandos principais do BMad:
-
-• npx bmad-method status - Ver instalaçêo
-• npx bmad-method list:agents - Listar agentes
-• npx bmad-method list:expansions - Ver pacotes
-• npx bmad-method update - Atualizar
-• npx bmad-method help - Ajuda
+\u2022 npx bmad-method status - Ver instala\xE7\xEAo
+\u2022 npx bmad-method list:agents - Listar agentes
+\u2022 npx bmad-method list:expansions - Ver pacotes
+\u2022 npx bmad-method update - Atualizar
+\u2022 npx bmad-method help - Ajuda
 
 Para usar agentes na IDE:
-"As dev, implemente uma funçêo de login"
-"As ux-expert, crie um mockup de dashboard"`
-    },
+"As dev, implemente uma fun\xE7\xEAo de login"
+"As ux-expert, crie um mockup de dashboard"`},agents:{keywords:["agentes","agente","quais agentes","especialistas","roles"],answer:`Agentes principais do BMad:
 
-    // Agentes principais
-    agents: {
-        keywords: ['agentes', 'agente', 'quais agentes', 'especialistas', 'roles'],
-        answer: `Agentes principais do BMad:
+\u{1F680} dev - Desenvolvedor Full Stack
+Usar para: criar c\xF3digo, corrigir bugs, implementar features
 
-🚀 dev - Desenvolvedor Full Stack
-Usar para: criar código, corrigir bugs, implementar features
+\u{1F3A8} ux-expert - Designer UX/UI
+Usar para: interfaces, wireframes, experi\xEAncia do usu\xE1rio
 
-🎨 ux-expert - Designer UX/UI
-Usar para: interfaces, wireframes, experiência do usuário
+\u{1F4CB} pm - Gerente de Produto
+Usar para: PRDs, estrat\xE9gia, planejamento de features
 
-📋 pm - Gerente de Produto
-Usar para: PRDs, estratégia, planejamento de features
-
-🏗️ architect - Arquiteto de Software
+\u{1F3D7}\uFE0F architect - Arquiteto de Software
 Usar para: design de sistema, arquitetura, escolha de tech
 
-🔍 analyst - Analista de Negócios
-Usar para: pesquisa, análise competitiva, brainstorming
+\u{1F50D} analyst - Analista de Neg\xF3cios
+Usar para: pesquisa, an\xE1lise competitiva, brainstorming
 
-🧪 qa - Especialista em Testes
-Usar para: testes, qualidade, revisêo de código`
-    },
-
-    // Agente específico - dev
-    agent_dev: {
-        keywords: ['dev', 'desenvolvedor', 'programar', 'código'],
-        answer: `Agente DEV (Desenvolvedor Full Stack)
+\u{1F9EA} qa - Especialista em Testes
+Usar para: testes, qualidade, revis\xEAo de c\xF3digo`},agent_dev:{keywords:["dev","desenvolvedor","programar","c\xF3digo"],answer:`Agente DEV (Desenvolvedor Full Stack)
 
 Nome: dev
-Quando usar: Implementaçêo de código, debugging, refatoraçêo, desenvolvimento
+Quando usar: Implementa\xE7\xEAo de c\xF3digo, debugging, refatora\xE7\xEAo, desenvolvimento
 
 Exemplos de uso:
-• "As dev, crie uma funçêo que calcule juros compostos"
-• "As dev, corrija o bug na autenticaçêo"
-• "As dev, refatore este código para melhor performance"
-• "As dev, adicione validaçêo de formulário"`
-    },
-
-    // Agente específico - ux-expert
-    agent_ux: {
-        keywords: ['ux', 'designer', 'interface', 'ui', 'design'],
-        answer: `Agente UX-EXPERT (Designer UX/UI)
+\u2022 "As dev, crie uma fun\xE7\xEAo que calcule juros compostos"
+\u2022 "As dev, corrija o bug na autentica\xE7\xEAo"
+\u2022 "As dev, refatore este c\xF3digo para melhor performance"
+\u2022 "As dev, adicione valida\xE7\xEAo de formul\xE1rio"`},agent_ux:{keywords:["ux","designer","interface","ui","design"],answer:`Agente UX-EXPERT (Designer UX/UI)
 
 Nome: Sally (ux-expert)
-Quando usar: Design de interfaces, wireframes, protótipos, experiência do usuário
+Quando usar: Design de interfaces, wireframes, prot\xF3tipos, experi\xEAncia do usu\xE1rio
 
 Exemplos de uso:
-• "As ux-expert, desenhe uma tela de login moderna"
-• "As ux-expert, crie wireframes para dashboard"
-• "As ux-expert, melhore a UX do checkout"
-• "As ux-expert, sugira melhorias de acessibilidade"`
-    },
-
-    // Agente específico - pm
-    agent_pm: {
-        keywords: ['pm', 'product manager', 'gerente', 'prd'],
-        answer: `Agente PM (Gerente de Produto)
+\u2022 "As ux-expert, desenhe uma tela de login moderna"
+\u2022 "As ux-expert, crie wireframes para dashboard"
+\u2022 "As ux-expert, melhore a UX do checkout"
+\u2022 "As ux-expert, sugira melhorias de acessibilidade"`},agent_pm:{keywords:["pm","product manager","gerente","prd"],answer:`Agente PM (Gerente de Produto)
 
 Nome: pm
-Quando usar: Criaçêo de PRDs, estratégia de produto, priorizaçêo, planejamento
+Quando usar: Cria\xE7\xEAo de PRDs, estrat\xE9gia de produto, prioriza\xE7\xEAo, planejamento
 
 Exemplos de uso:
-• "As pm, crie um PRD para um app de delivery"
-• "As pm, defina a estratégia para o próximo trimestre"
-• "As pm, priorize estas features"
-• "As pm, crie critérios de aceitaçêo para esta história"`
-    },
-
-    // Primeiro projeto
-    first_project: {
-        keywords: ['primeiro projeto', 'começar projeto', 'criar projeto', 'exemplo prático'],
-        answer: `Para criar seu primeiro projeto com BMad:
+\u2022 "As pm, crie um PRD para um app de delivery"
+\u2022 "As pm, defina a estrat\xE9gia para o pr\xF3ximo trimestre"
+\u2022 "As pm, priorize estas features"
+\u2022 "As pm, crie crit\xE9rios de aceita\xE7\xEAo para esta hist\xF3ria"`},first_project:{keywords:["primeiro projeto","come\xE7ar projeto","criar projeto","exemplo pr\xE1tico"],answer:`Para criar seu primeiro projeto com BMad:
 
 1. Planejar: "As analyst, defina requisitos de um sistema de agendamento"
 2. PRD: "As pm, crie um PRD baseado nos requisitos"
-3. Arquitetura: "As architect, defina a arquitetura técnica"
+3. Arquitetura: "As architect, defina a arquitetura t\xE9cnica"
 4. Design: "As ux-expert, crie wireframes das telas"
 5. Implementar: "As dev, implemente a funcionalidade"
 
-Dica: Trabalhe por etapas, use o agente certo para cada tarefa!`
-    },
+Dica: Trabalhe por etapas, use o agente certo para cada tarefa!`},use_cases:{keywords:["casos de uso","exemplos","usar para","aplica\xE7\xF5es","profiss\xEAo"],answer:`Casos de uso por profiss\xEAo:
 
-    // Casos de uso
-    use_cases: {
-        keywords: ['casos de uso', 'exemplos', 'usar para', 'aplicações', 'profissêo'],
-        answer: `Casos de uso por profissêo:
+\u{1F468}\u200D\u2696\uFE0F Advogados:
+\u2022 Sistema de gest\xEAo de processos
+\u2022 An\xE1lise autom\xE1tica de contratos
+\u2022 Calculadora de honor\xE1rios
 
-👨‍⚖️ Advogados:
-• Sistema de gestêo de processos
-• Análise automática de contratos
-• Calculadora de honorários
+\u{1F468}\u200D\u2695\uFE0F M\xE9dicos:
+\u2022 Prontu\xE1rio eletr\xF4nico
+\u2022 Agendamento de consultas
+\u2022 Portal do paciente
 
-👨‍⚕️ Médicos:
-• Prontuário eletrônico
-• Agendamento de consultas
-• Portal do paciente
+\u{1F468}\u200D\u{1F3EB} Professores:
+\u2022 Plataforma de exerc\xEDcios
+\u2022 Sistema de corre\xE7\xEAo autom\xE1tica
+\u2022 Gerador de provas
 
-👨‍🏫 Professores:
-• Plataforma de exercícios
-• Sistema de correçêo automática
-• Gerador de provas
+\u{1F4BC} Empreendedores:
+\u2022 Landing pages
+\u2022 CRM simples
+\u2022 Dashboard de m\xE9tricas`},expansions:{keywords:["expans\xF5es","pacotes","expansion","extens\xF5es"],answer:`Pacotes de Expans\xEAo dispon\xEDveis:
 
-💼 Empreendedores:
-• Landing pages
-• CRM simples
-• Dashboard de métricas`
-    },
-
-    // Expansões
-    expansions: {
-        keywords: ['expansões', 'pacotes', 'expansion', 'extensões'],
-        answer: `Pacotes de Expansêo disponíveis:
-
-📦 bmad-2d-phaser-game-dev
+\u{1F4E6} bmad-2d-phaser-game-dev
 Desenvolvimento de jogos 2D com Phaser
 
-📦 bmad-infrastructure-devops
+\u{1F4E6} bmad-infrastructure-devops
 DevOps e Infraestrutura
 
-📦 bmad-creative-writing
+\u{1F4E6} bmad-creative-writing
 Escrita criativa e storytelling
 
-📦 bmad-godot-game-dev
+\u{1F4E6} bmad-godot-game-dev
 Desenvolvimento com Godot
 
-Para ver todos: npx bmad-method list:expansions`
-    },
+Para ver todos: npx bmad-method list:expansions`},version:{keywords:["vers\xEAo","version","atualizar","update"],answer:`A vers\xEAo atual do BMad mostrada nesta academy \xE9 4.44.1.
 
-    // Versêo
-    version: {
-        keywords: ['versêo', 'version', 'atualizar', 'update'],
-        answer: `A versêo atual do BMad mostrada nesta academy é 4.44.1.
-
-Para verificar sua versêo:
+Para verificar sua vers\xEAo:
 npx bmad-method status
 
 Para atualizar:
 npx bmad-method update
 
-Para verificar se há atualizações:
-npx bmad-method update-check`
-    },
+Para verificar se h\xE1 atualiza\xE7\xF5es:
+npx bmad-method update-check`},help:{keywords:["ajuda","help","socorro","n\xEAo sei","d\xFAvida"],answer:`Como posso te ajudar?
 
-    // Ajuda geral
-    help: {
-        keywords: ['ajuda', 'help', 'socorro', 'nêo sei', 'dúvida'],
-        answer: `Como posso te ajudar?
+Voc\xEA pode perguntar sobre:
+\u2022 O que \xE9 o BMad
+\u2022 Como instalar
+\u2022 Quais s\xEAo os agentes
+\u2022 Como criar um projeto
+\u2022 Comandos dispon\xEDveis
+\u2022 Casos de uso pr\xE1ticos
+\u2022 Pacotes de expans\xEAo
 
-Você pode perguntar sobre:
-• O que é o BMad
-• Como instalar
-• Quais sêo os agentes
-• Como criar um projeto
-• Comandos disponíveis
-• Casos de uso práticos
-• Pacotes de expansêo
+Ou navegue pelo tutorial para aprender passo a passo!`},ides:{keywords:["ide","editor","cursor","vscode","code","copilot"],answer:`IDEs suportadas pelo BMad:
 
-Ou navegue pelo tutorial para aprender passo a passo!`
-    },
-
-    // IDEs suportadas
-    ides: {
-        keywords: ['ide', 'editor', 'cursor', 'vscode', 'code', 'copilot'],
-        answer: `IDEs suportadas pelo BMad:
-
-• Claude Code (VS Code + Claude) - Sintaxe: /agente
-• Cursor - Sintaxe: @agente
-• VS Code + Copilot - Sintaxe: @agente
-• Windsurf (Codeium) - Sintaxe: @agente
-• Gemini (Google AI Studio)
-• OpenCode (via opencode.jsonc)
-• Codex CLI (Terminal)
-• Codex Web (GitHub Web via AGENTS.md)
+\u2022 Claude Code (VS Code + Claude) - Sintaxe: /agente
+\u2022 Cursor - Sintaxe: @agente
+\u2022 VS Code + Copilot - Sintaxe: @agente
+\u2022 Windsurf (Codeium) - Sintaxe: @agente
+\u2022 Gemini (Google AI Studio)
+\u2022 OpenCode (via opencode.jsonc)
+\u2022 Codex CLI (Terminal)
+\u2022 Codex Web (GitHub Web via AGENTS.md)
 
 A sintaxe varia por IDE:
-- / (slash) → Claude Code
-- @ (arroba) → Cursor, VS Code, Windsurf
-- "As agente," → Linguagem natural (funciona em todas)
+- / (slash) \u2192 Claude Code
+- @ (arroba) \u2192 Cursor, VS Code, Windsurf
+- "As agente," \u2192 Linguagem natural (funciona em todas)
 
-O BMad se integra com estas IDEs através de arquivos de configuraçêo na pasta .bmad-core do seu projeto.`
-    },
+O BMad se integra com estas IDEs atrav\xE9s de arquivos de configura\xE7\xEAo na pasta .bmad-core do seu projeto.`},qa_advanced:{keywords:["qa avan\xE7ado","test architect","quality gate","risk","*risk","*design","test strategy"],answer:`QA Test Architect - Comandos Avan\xE7ados:
 
-    // QA Avançado (Test Architect)
-    qa_advanced: {
-        keywords: ['qa avançado', 'test architect', 'quality gate', 'risk', '*risk', '*design', 'test strategy'],
-        answer: `QA Test Architect - Comandos Avançados:
-
-O agente QA do BMad é um Test Architect profissional, nêo apenas um revisor de código.
+O agente QA do BMad \xE9 um Test Architect profissional, n\xEAo apenas um revisor de c\xF3digo.
 
 COMANDOS PRINCIPAIS:
-• *risk      - Análise de riscos (antes de desenvolver)
-• *design    - Criar estratégia de testes
-• *trace     - Verificar cobertura de requisitos
-• *nfr       - Validar NFRs (Security, Performance, etc)
-• *review    - Revisêo completa + refactoring
-• *gate      - Quality Gate decision (PASS/FAIL/CONCERNS)
+\u2022 *risk      - An\xE1lise de riscos (antes de desenvolver)
+\u2022 *design    - Criar estrat\xE9gia de testes
+\u2022 *trace     - Verificar cobertura de requisitos
+\u2022 *nfr       - Validar NFRs (Security, Performance, etc)
+\u2022 *review    - Revis\xEAo completa + refactoring
+\u2022 *gate      - Quality Gate decision (PASS/FAIL/CONCERNS)
 
 QUANDO USAR:
-- *risk e *design → ANTES de codificar (planning)
-- *trace e *nfr → DURANTE desenvolvimento (checkpoints)
-- *review e *gate → DEPOIS de implementar (review)
+- *risk e *design \u2192 ANTES de codificar (planning)
+- *trace e *nfr \u2192 DURANTE desenvolvimento (checkpoints)
+- *review e *gate \u2192 DEPOIS de implementar (review)
 
 SINTAXE:
 @qa *risk docs/stories/epic1.story1-login.md
@@ -245,128 +162,104 @@ SINTAXE:
 
 QUALITY GATES:
 - PASS: Tudo ok, pode continuar
-- CONCERNS: Issues nêo-críticos, revisar
-- FAIL: Issues críticos, corrigir antes
-- WAIVED: Aceito com justificativa`
-    },
-
-    // Workflow completo
-    workflow: {
-        keywords: ['workflow', 'fluxo', 'processo', 'como funciona', 'ordem certa'],
-        answer: `Workflow Completo do BMad Method:
+- CONCERNS: Issues n\xEAo-cr\xEDticos, revisar
+- FAIL: Issues cr\xEDticos, corrigir antes
+- WAIVED: Aceito com justificativa`},workflow:{keywords:["workflow","fluxo","processo","como funciona","ordem certa"],answer:`Workflow Completo do BMad Method:
 
 FASE 1: PLANNING (Web UI recomendado)
 1. @analyst - Research e requisitos
 2. @pm - Criar PRD (Product Requirements Document)
-3. @architect - Definir arquitetura técnica
+3. @architect - Definir arquitetura t\xE9cnica
 4. @ux-expert - (Opcional) Front-end spec
 5. @po - Validar documentos
 
 FASE 2: SHARDING (IDE)
-6. @po shard PRD - Dividir em épicos/stories
+6. @po shard PRD - Dividir em \xE9picos/stories
 7. @po shard Architecture - Dividir arquitetura
 
 FASE 3: DEVELOPMENT (IDE)
-8. @sm - Draftar próxima story do épico
+8. @sm - Draftar pr\xF3xima story do \xE9pico
 9. @qa *risk - Avaliar riscos da story
-10. @qa *design - Criar estratégia de testes
+10. @qa *design - Criar estrat\xE9gia de testes
 11. @dev *develop-story - Implementar
 12. @qa *review - Revisar e criar quality gate
-13. Commit código
-14. Repetir 8-13 até completar épico
+13. Commit c\xF3digo
+14. Repetir 8-13 at\xE9 completar \xE9pico
 
 PROJETOS PEQUENOS:
-pm → dev → qa (simplificado)
+pm \u2192 dev \u2192 qa (simplificado)
 
-PROJETOS MÉDIOS:
-analyst → pm → architect → ux-expert → dev → qa
+PROJETOS M\xC9DIOS:
+analyst \u2192 pm \u2192 architect \u2192 ux-expert \u2192 dev \u2192 qa
 
 PROJETOS GRANDES:
-Workflow completo com SM, PO e QA gates`
-    },
+Workflow completo com SM, PO e QA gates`},sharding:{keywords:["sharding","shard","dividir","epics","stories","epic","story"],answer:`Sharding no BMad Method:
 
-    // Sharding
-    sharding: {
-        keywords: ['sharding', 'shard', 'dividir', 'epics', 'stories', 'epic', 'story'],
-        answer: `Sharding no BMad Method:
+O QUE \xC9:
+Sharding = dividir documentos grandes em peda\xE7os menores
 
-O QUE É:
-Sharding = dividir documentos grandes em pedaços menores
-
-POR QUÊ:
-- PRD e Architecture sêo muito grandes
-- Dev precisa de pedaços pequenos (stories)
-- Cada story = 1 tarefa implementável
+POR QU\xCA:
+- PRD e Architecture s\xEAo muito grandes
+- Dev precisa de peda\xE7os pequenos (stories)
+- Cada story = 1 tarefa implement\xE1vel
 
 COMO FUNCIONA:
 1. PM cria PRD completo (docs/prd.md)
 2. Architect cria Architecture (docs/architecture.md)
-3. PO shard PRD → docs/epics/*.md
-4. PO shard Architecture → docs/architecture/*.md
-5. SM pega 1 épico → cria stories (docs/stories/*.md)
+3. PO shard PRD \u2192 docs/epics/*.md
+4. PO shard Architecture \u2192 docs/architecture/*.md
+5. SM pega 1 \xE9pico \u2192 cria stories (docs/stories/*.md)
 6. Dev implementa 1 story por vez
 
 COMANDO:
-@po shard o PRD em épicos e stories
-@po shard a arquitetura por módulos
+@po shard o PRD em \xE9picos e stories
+@po shard a arquitetura por m\xF3dulos
 
 ESTRUTURA GERADA:
 docs/
-  ├── prd.md (original)
-  ├── architecture.md (original)
-  ├── epics/
-  │   ├── epic1-authentication.md
-  │   └── epic2-user-management.md
-  └── stories/
-      ├── epic1.story1-login.md
-      └── epic1.story2-register.md`
-    },
-
-    // SM e PO
-    sm_po: {
-        keywords: ['sm', 'scrum master', 'po', 'product owner', 'stories', 'sprint'],
-        answer: `SM (Scrum Master) e PO (Product Owner):
+  \u251C\u2500\u2500 prd.md (original)
+  \u251C\u2500\u2500 architecture.md (original)
+  \u251C\u2500\u2500 epics/
+  \u2502   \u251C\u2500\u2500 epic1-authentication.md
+  \u2502   \u2514\u2500\u2500 epic2-user-management.md
+  \u2514\u2500\u2500 stories/
+      \u251C\u2500\u2500 epic1.story1-login.md
+      \u2514\u2500\u2500 epic1.story2-register.md`},sm_po:{keywords:["sm","scrum master","po","product owner","stories","sprint"],answer:`SM (Scrum Master) e PO (Product Owner):
 
 SCRUM MASTER (SM):
-• Gerencia stories e sprints
-• Pega épicos e cria stories detalhadas
-• Divide stories em tasks
-• Organiza desenvolvimento iterativo
+\u2022 Gerencia stories e sprints
+\u2022 Pega \xE9picos e cria stories detalhadas
+\u2022 Divide stories em tasks
+\u2022 Organiza desenvolvimento iterativo
 
 Quando usar:
-@sm crie stories para o próximo sprint baseado neste épico
-@sm draft a próxima story do épico de autenticaçêo
+@sm crie stories para o pr\xF3ximo sprint baseado neste \xE9pico
+@sm draft a pr\xF3xima story do \xE9pico de autentica\xE7\xEAo
 
 PRODUCT OWNER (PO):
-• Valida documentos (PRD vs Architecture)
-• Faz sharding (divide docs grandes)
-• Garante alinhamento entre planejamento e implementaçêo
+\u2022 Valida documentos (PRD vs Architecture)
+\u2022 Faz sharding (divide docs grandes)
+\u2022 Garante alinhamento entre planejamento e implementa\xE7\xEAo
 
 Quando usar:
 @po valide o PRD contra a arquitetura
-@po shard o PRD em épicos e stories
-@po shard a arquitetura por módulos
+@po shard o PRD em \xE9picos e stories
+@po shard a arquitetura por m\xF3dulos
 
 WORKFLOW:
-Planning → PO valida → PO shard → SM cria stories → Dev implementa`
-    },
+Planning \u2192 PO valida \u2192 PO shard \u2192 SM cria stories \u2192 Dev implementa`},quality_gates:{keywords:["quality gate","gate","pass","fail","concerns","waived"],answer:`Quality Gates no BMad:
 
-    // Quality Gates
-    quality_gates: {
-        keywords: ['quality gate', 'gate', 'pass', 'fail', 'concerns', 'waived'],
-        answer: `Quality Gates no BMad:
+O QUE S\xEAO:
+Decis\xF5es de qualidade que o QA faz ap\xF3s revisar c\xF3digo
 
-O QUE SêO:
-Decisões de qualidade que o QA faz após revisar código
+STATUS POSS\xCDVEIS:
+\u2022 PASS - Tudo ok, pode prosseguir
+\u2022 CONCERNS - Issues n\xEAo-cr\xEDticos encontrados
+\u2022 FAIL - Issues cr\xEDticos, precisa corrigir
+\u2022 WAIVED - Issues aceitos com justificativa
 
-STATUS POSSÍVEIS:
-• PASS - Tudo ok, pode prosseguir
-• CONCERNS - Issues nêo-críticos encontrados
-• FAIL - Issues críticos, precisa corrigir
-• WAIVED - Issues aceitos com justificativa
-
-QUANDO É CRIADO:
-Após @qa *review da story implementada
+QUANDO \xC9 CRIADO:
+Ap\xF3s @qa *review da story implementada
 
 ONDE FICA:
 docs/qa/gates/{epic}.{story}-{slug}.yml
@@ -380,34 +273,15 @@ P0 Tests: 8/8 passing
 COMO USAR:
 1. Dev marca story "Ready for Review"
 2. @qa *review {story} - QA analisa tudo
-3. QA cria quality gate com decisêo
-4. Se FAIL → Dev corrige → @qa *gate atualiza
-5. Se PASS → Story done → próxima story`
-    }
-};
-
-// Funçêo para buscar resposta na base de conhecimento
-function findAnswer(question) {
-    const questionLower = question.toLowerCase().trim();
-
-    // Buscar correspondência nas keywords
-    for (const [key, data] of Object.entries(knowledgeBase)) {
-        for (const keyword of data.keywords) {
-            if (questionLower.includes(keyword)) {
-                return data.answer;
-            }
-        }
-    }
-
-    // Resposta padrêo se nêo encontrar
-    return `Desculpe, nêo encontrei uma resposta específica para isso.
+3. QA cria quality gate com decis\xEAo
+4. Se FAIL \u2192 Dev corrige \u2192 @qa *gate atualiza
+5. Se PASS \u2192 Story done \u2192 pr\xF3xima story`}};function findAnswer(a){const s=a.toLowerCase().trim();for(const[o,e]of Object.entries(knowledgeBase))for(const r of e.keywords)if(s.includes(r))return e.answer;return`Desculpe, n\xEAo encontrei uma resposta espec\xEDfica para isso.
 
 Tente perguntar sobre:
-• O que é o BMad
-• Como instalar
-• Quais agentes existem
-• Como criar um projeto
-• Comandos disponíveis
+\u2022 O que \xE9 o BMad
+\u2022 Como instalar
+\u2022 Quais agentes existem
+\u2022 Como criar um projeto
+\u2022 Comandos dispon\xEDveis
 
-Ou explore o Tutorial para aprender mais!`;
-}
+Ou explore o Tutorial para aprender mais!`}
