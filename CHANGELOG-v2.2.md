@@ -241,7 +241,7 @@ start index.html  # Windows
 ## 📞 Suporte
 
 - 💬 Discord oficial: `discord.gg/gk8jAdXWmj`
-- 🐛 Issues: [github.com/linnoff88-dev/BMAD-Academy/issues](https://github.com/inematds/BMAD-Academy/issues)
+- 🐛 Issues: [github.com/linnoff88-dev/BMAD-Academy/issues](https://github.com/linnoff88-dev/BMAD-Academy/issues)
 - 📧 Email: linnoff88-dev@gmail.com
 
 ---

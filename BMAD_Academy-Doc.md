@@ -4,7 +4,7 @@
 
 Plataforma educacional interativa em português para ensinar o **BMad Method** - framework de agentes de IA que permite criar soluções sem ser programador.
 
-**URL do Repositório:** https://github.com/inematds/BMAD-Academy
+**URL do Repositório:** https://github.com/linnoff88-dev/BMAD-Academy
 
 ---
 
@@ -953,7 +953,7 @@ bmad-academy/
 
 1. **Fork o repositório**
    ```bash
-   https://github.com/inematds/BMAD-Academy
+   https://github.com/linnoff88-dev/BMAD-Academy
    ```
 
 2. **Clone seu fork**
@@ -1003,7 +1003,7 @@ A definir (sugestão: MIT License)
 
 **ARCKHÉ AI**
 - Email: linnoff88-dev@gmail.com
-- GitHub: [@linnoff88-dev](https://github.com/inematds)
+- GitHub: [@linnoff88-dev](https://github.com/linnoff88-dev)
 
 ---
 
@@ -1019,7 +1019,7 @@ A definir (sugestão: MIT License)
 
 Encontrou um bug? Tem uma sugestão?
 
-- **Issues:** https://github.com/inematds/BMAD-Academy/issues
+- **Issues:** https://github.com/linnoff88-dev/BMAD-Academy/issues
 - **Email:** linnoff88-dev@gmail.com
 
 ---

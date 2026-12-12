@@ -1256,7 +1256,7 @@ As dev, implemente fun\xE7\xE3o de login
                         <li>Sistema operacional</li>
                     </ul>
                 </li>
-                <li>Abra issue no GitHub: https://github.com/inematds/BMAD-Academy/issues</li>
+                <li>Abra issue no GitHub: https://github.com/linnoff88-dev/BMAD-Academy/issues</li>
                 <li>Ou pergunte no chatbot desta academy!</li>
             </ol>
 
@@ -1697,7 +1697,7 @@ node_modules/
             <h4>Reposit\xF3rios Oficiais:</h4>
             <ul>
                 <li>\u{1F3EB} <strong>ARCKH\xC9 AI BMad Academy:</strong><br>
-                    <code>https://github.com/inematds/BMAD-Academy</code><br>
+                    <code>https://github.com/linnoff88-dev/BMAD-Academy</code><br>
                     <em>Este projeto (academy)</em>
                 </li>
                 <li>\u{1F680} <strong>BMad Method (oficial):</strong><br>
@@ -1727,7 +1727,7 @@ node_modules/
 
             <p><strong>1. Melhorias nesta Academy:</strong></p>
             <ol>
-                <li>Fork: <code>https://github.com/inematds/BMAD-Academy</code></li>
+                <li>Fork: <code>https://github.com/linnoff88-dev/BMAD-Academy</code></li>
                 <li>Crie branch: <code>git checkout -b feature/minha-melhoria</code></li>
                 <li>Fa\xE7a mudan\xE7as</li>
                 <li>Commit: <code>git commit -m "feat: adiciona nova li\xE7\xE3o"</code></li>
@@ -1819,7 +1819,7 @@ node_modules/
 
             <p style="text-align: center;">
                 <strong>Gostou da academy? D\xEA uma \u2B50 no GitHub!</strong><br>
-                <code>https://github.com/inematds/BMAD-Academy</code>
+                <code>https://github.com/linnoff88-dev/BMAD-Academy</code>
             </p>
         `},{id:16,title:"QA Test Architect (Avan\xE7ado)",content:`
             <h2>QA como Test Architect Profissional</h2>

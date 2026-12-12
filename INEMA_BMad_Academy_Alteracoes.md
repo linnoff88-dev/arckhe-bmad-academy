@@ -1,7 +1,7 @@
-# 🧭 ARCKHÉ BMad Academy – Registro de Alterações e Melhorias
+# 🧭 ARCKHÉ AI BMad Academy – Registro de Alterações e Melhorias
 
 ### Objetivo
-Consolidar todas as mudanças e aprimoramentos feitos durante o desenvolvimento da ARCKHÉ BMad Academy v2.0.
+Consolidar todas as mudanças e aprimoramentos feitos durante o desenvolvimento da ARCKHÉ AI BMad Academy v2.0.
 
 ---
 
@@ -93,7 +93,7 @@ Consolidar todas as mudanças e aprimoramentos feitos durante o desenvolvimento 
 
 ---
 
-### ê°Å¸ÂÂ  Home Page Interativa
+### 🏠 Home Page Interativa
 
 **Feature Cards Clicáveis**:
 - "Agentes Inteligentes" → Lição 3
@@ -172,7 +172,7 @@ Consolidar todas as mudanças e aprimoramentos feitos durante o desenvolvimento 
 
 ---
 
-### ê°Å¸âÂ Documentação
+### 📝 Documentação
 
 **README.md**:
 - Badges profissionais (License, Version, PRs Welcome)
@@ -300,7 +300,7 @@ Consolidar todas as mudanças e aprimoramentos feitos durante o desenvolvimento 
 
 ## Resumo Executivo
 
-A **ARCKHÉ BMad Academy v2.0** é uma plataforma educacional completa que ensina o BMad Method do básico ao avançado, com:
+A **ARCKHÉ AI BMad Academy v2.0** é uma plataforma educacional completa que ensina o BMad Method do básico ao avançado, com:
 
 ✅ **15 lições** completas e práticas
 ✅ **Playground interativo** com terminal simulado
@@ -316,5 +316,5 @@ A **ARCKHÉ BMad Academy v2.0** é uma plataforma educacional completa que ensin
 
 ---
 
-**Desenvolvido com 🤖 por ARCKHÉ usando BMad Method e Claude Code**
+**Desenvolvido com 🤖 por ARCKHÉ AI usando BMad Method e Claude Code**
 **Versão**: 2.0.0 | **Data**: Outubro 2024
